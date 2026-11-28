@@ -10,7 +10,6 @@ import NavbarCatalogSearch from "@/components/nav/NavbarCatalogSearch";
 const MENU_ITEMS = [
   // { label: "Home", href: "/" },
   { label: "About Us", href: "/about" },
-  { label: "Case Studies", href: "/case-studies" },
   // { label: "Contact", href: "/quote" },
 ];
 
@@ -277,12 +276,6 @@ export default function HomeHeroNavbar({ variant = "overlay" }: HomeHeroNavbarPr
             >
               Get a Quote
             </Link>
-            {/* <Link
-              href="/studio"
-              className="inline-flex items-center justify-center rounded-full bg-[#1dd1a1] px-4 py-2.5 text-sm font-bold text-[#0f2f22] shadow-[0_6px_24px_rgba(29,209,161,0.35)] transition-all hover:bg-[#37dfb2] lg:px-5"
-            >
-              Create 3D Mockup
-            </Link> */}
           </div>
 
           {/* Mobile: search (left of hamburger) + hamburger */}
@@ -422,20 +415,13 @@ export default function HomeHeroNavbar({ variant = "overlay" }: HomeHeroNavbarPr
               </li>
             </ul>
 
-            <div className="mt-3 grid grid-cols-2 gap-2.5">
+            <div className="mt-3">
               <Link
                 href="/quote"
                 onClick={() => setOpen(false)}
-                className="inline-flex items-center justify-center rounded-lg border border-white/20 bg-white/10 px-3 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-white/15 active:scale-[0.99]"
+                className="inline-flex w-full items-center justify-center rounded-lg border border-white/20 bg-white/10 px-3 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-white/15 active:scale-[0.99]"
               >
                 Get a Quote
-              </Link>
-              <Link
-                href="/studio"
-                onClick={() => setOpen(false)}
-                className="inline-flex items-center justify-center rounded-lg bg-[#1dd1a1] px-3 py-2.5 text-[#0f2f22] text-sm font-bold"
-              >
-                Create Mockup
               </Link>
             </div>
           </div>

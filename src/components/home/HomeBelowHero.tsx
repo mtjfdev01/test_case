@@ -1,25 +1,28 @@
 "use client";
 
-import ComparisonSection from "@/components/home/ComparisonSection";
-import MobileComparison from "@/components/home/MobileComparison";
+import { useState } from "react";
 // import CategoryFocusCarousel from "@/components/home/CategoryFocusCarousel";
 import HowItWorks from "@/components/home/HowItWorks";
 import NewHowItWorks from "@/components/home/NewHowItWorks";
-import CreativeDirection from "@/components/home/CreativeDirection";
 import TestimonialsSection from "@/components/home/TestimonialsSection";
 import HomeFaqs from "@/components/home/HomeFaqs";
 import Footer from "@/components/home/Footer";
-import AdvanceStudioShowCase from "@/components/common/AdvanceStudioShowCase";
 import AllProductsRowCarousel from "@/components/home/AllProductsRowCarousel";
 import PackagingInfoTabs from "@/components/sale/PackagingInfoTabs";
 import { CategoriesLayout } from "./categories_layout";
 
 type Props = {
-  productQuery: string;
-  onProductQueryChange: (value: string) => void;
+  productQuery?: string;
+  onProductQueryChange?: (value: string) => void;
 };
 
-export default function HomeBelowHero({ productQuery, onProductQueryChange }: Props) {
+export default function HomeBelowHero({
+  productQuery: externalQuery,
+  onProductQueryChange,
+}: Props = {}) {
+  const [internalQuery, setInternalQuery] = useState("");
+  const productQuery = externalQuery !== undefined ? externalQuery : internalQuery;
+  const setProductQuery = onProductQueryChange ?? setInternalQuery;
   return (
     <>
      <CategoriesLayout />
@@ -35,7 +38,7 @@ export default function HomeBelowHero({ productQuery, onProductQueryChange }: Pr
             <div className="relative w-full">
               <input
                 value={productQuery}
-                onChange={(e) => onProductQueryChange(e.target.value)}
+                onChange={(e) => setProductQuery(e.target.value)}
                 placeholder="Search products…"
                 className="h-12 w-full rounded-2xl border border-[#103a2a]/15 bg-white px-4 pr-11 text-sm text-[#103a2a] shadow-sm outline-none placeholder:text-[#103a2a]/45 focus:border-[#57d7aa]/70 focus:ring-4 focus:ring-[#57d7aa]/15"
               />
@@ -67,12 +70,6 @@ export default function HomeBelowHero({ productQuery, onProductQueryChange }: Pr
         <HowItWorks />
       </div>
       <PackagingInfoTabs className="mb-12 mt-12 md:mt-20" />
-      <AdvanceStudioShowCase />
-      <MobileComparison />
-      <div className="hidden md:block">
-        <ComparisonSection />
-      </div>
-      <CreativeDirection />
       <TestimonialsSection />
       <HomeFaqs />
       <Footer />

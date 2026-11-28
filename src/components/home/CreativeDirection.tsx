@@ -299,15 +299,6 @@ export default function CreativeDirection() {
               </svg>
             </span>
           </Link>
-          <Link
-            href="/case-studies"
-            className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/10 px-5 py-3.5 text-sm font-semibold text-white shadow-[0_8px_24px_rgba(0,0,0,0.2)] backdrop-blur transition-colors hover:border-white/35 hover:bg-white/15 active:scale-[0.99] sm:px-6"
-          >
-            View Our Work
-            <svg className="h-3.5 w-3.5 shrink-0 opacity-90" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden>
-              <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
-            </svg>
-          </Link>
         </div>
       </div>
     </section>

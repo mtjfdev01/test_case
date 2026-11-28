@@ -232,41 +232,11 @@ export function getAllCatalogProductSlugs(): string[] {
 }
 
 /** How many PDPs to list in the sitemap (and mark indexable) per category hub. */
-export const SITEMAP_PRODUCTS_PER_CATEGORY = 3;
-
-const CORE_TAB_ID = "core_products";
-
 /**
- * Flagship PDP slugs for crawl/index: up to `SITEMAP_PRODUCTS_PER_CATEGORY` per hub,
- * preferring Core Products so category pages and a few SKUs rank instead of the full catalog.
+ * All catalog PDP slugs for crawl/index across all categories.
  */
-export function getSitemapFeaturedProductSlugs(
-  perCategory: number = SITEMAP_PRODUCTS_PER_CATEGORY,
-): string[] {
-  const seen = new Set<string>();
-  const slugs: string[] = [];
-
-  for (const category of getAllCategorySlugs()) {
-    const cfg = getCategoryPageConfig(category);
-    if (!cfg?.products.length) continue;
-
-    const ranked = [
-      ...cfg.products.filter((p) => p.tabId === CORE_TAB_ID),
-      ...cfg.products.filter((p) => p.tabId !== CORE_TAB_ID),
-    ];
-
-    let added = 0;
-    for (const product of ranked) {
-      if (added >= perCategory) break;
-      const slug = product.slug?.trim();
-      if (!slug || seen.has(slug)) continue;
-      seen.add(slug);
-      slugs.push(slug);
-      added += 1;
-    }
-  }
-
-  return slugs;
+export function getSitemapFeaturedProductSlugs(): string[] {
+  return getAllCatalogProductSlugs();
 }
 
 /** Tab id that shows every product in the list. */
@@ -371,21 +341,23 @@ export function getNavMegaMenuCategories(): NavMegaMenuCategory[] {
         columns: [],
       };
     }
-    const columns: NavMegaMenuColumn[] = NAV_MEGA_MENU_TAB_IDS.map((tabId) => {
-      const products = cfg.products
-        .filter((p) => p.tabId === tabId)
-        .map((p) => ({
-          slug: p.slug,
-          title: p.title,
-          href: productDetailHref(p.slug, tabId),
-        }));
-      return {
-        tabId,
-        label: NAV_MEGA_MENU_TAB_LABELS[tabId],
-        categoryHrefWithTab: `${base}?tab=${encodeURIComponent(tabId)}`,
-        products,
-      };
-    });
+    const columns: NavMegaMenuColumn[] = NAV_MEGA_MENU_TAB_IDS
+      .map((tabId) => {
+        const products = cfg.products
+          .filter((p) => p.tabId === tabId)
+          .map((p) => ({
+            slug: p.slug,
+            title: p.title,
+            href: productDetailHref(p.slug),
+          }));
+        return {
+          tabId,
+          label: NAV_MEGA_MENU_TAB_LABELS[tabId],
+          categoryHrefWithTab: `${base}?tab=${encodeURIComponent(tabId)}`,
+          products,
+        };
+      })
+      .filter((col) => col.products.length > 0);
     return {
       category: card.category,
       title: card.title,

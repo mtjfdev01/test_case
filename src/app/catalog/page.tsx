@@ -1,11 +1,8 @@
 import type { Metadata } from "next";
 import CatalogPage from "@/components/catalog/CatalogPage";
+import { catalogShareMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Explore Packaging Solutions | Brandsface",
-  description:
-    "Explore packaging solutions by category, industry, material, finish, and use case. Compare options and move toward audit or quote.",
-};
+export const metadata: Metadata = catalogShareMetadata();
 
 export default function CatalogRoutePage() {
   return <CatalogPage />;

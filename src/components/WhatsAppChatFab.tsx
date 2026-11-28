@@ -76,12 +76,7 @@ export default function WhatsAppChatFab() {
 
   return (
     <div
-      className={`fixed bottom-5 right-4 z-[10050] flex flex-col items-start gap-2.5 print:hidden transition-opacity duration-500 ${visibilityClass} sm:bottom-6 sm:left-5 sm:right-auto sm:flex-row sm:items-center sm:gap-2.5 md:bottom-7 md:left-6 lg:left-7`}
-      style={{
-        paddingBottom: "env(safe-area-inset-bottom, 0px)",
-        paddingLeft: "env(safe-area-inset-left, 0px)",
-        paddingRight: "env(safe-area-inset-right, 0px)",
-      }}
+      className={`fixed bottom-5 right-4 z-[10050] flex flex-col items-start gap-2.5 print:hidden transition-opacity duration-500 safe-area-fab ${visibilityClass} sm:bottom-6 sm:left-5 sm:right-auto sm:flex-row sm:items-center sm:gap-2.5 md:bottom-7 md:left-6 lg:left-7`}
     >
       <a
         href={telHref()}

@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import PolicyPageLayout from "@/components/legal/PolicyPageLayout";
 import { LEGAL_DOCS_LAST_UPDATED } from "@/data/siteContact";
+import { legalDocShareMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Shipping Policy | Brandsface",
-  description: "Delivery, freight, and risk for Brandsface packaging shipments.",
-};
+export const metadata: Metadata = legalDocShareMetadata(
+  "/shipping-policy",
+  "Shipping Policy",
+  "Delivery, freight, and shipping terms for Brandsface custom packaging orders to USA destinations.",
+);
 
 export default function ShippingPolicyPage() {
   return (

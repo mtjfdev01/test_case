@@ -41,57 +41,57 @@ const DISPLAY: Record<string, CategoryDisplayConfig> = {
   rigid_boxes: {
     description: "Custom rigid boxes for luxury products, magnetic closures, and premium gift packaging.",
     images: [
-      "/assets/images/categories/categories_layout/rigid_box/rigid_cat_main%20(1).png",
-      "/assets/images/categories/categories_layout/rigid_box/rigid_cat_main%20(2).png",
-      "/assets/images/categories/categories_layout/rigid_box/rigid_cat_main%20(3).png",
-      "/assets/images/categories/categories_layout/rigid_box/rigid_cat_main%20(4).png",
+      "/assets/images/categories/categories_layout/rigid_box/rigid_cat_main (1).png",
+      "/assets/images/categories/categories_layout/rigid_box/rigid_cat_main (2).png",
+      "/assets/images/categories/categories_layout/rigid_box/rigid_cat_main (3).png",
+      "/assets/images/categories/categories_layout/rigid_box/rigid_cat_main (4).png",
     ],
   },
   corrugated_boxes: {
     description: "Custom corrugated boxes for shipping, mailers, and durable branded cartons.",
     images: [
-      "/assets/images/categories/categories_layout/corrugrated/corrugrated%20(1).png",
-      "/assets/images/categories/categories_layout/corrugrated/corrugrated%20(2).png",
-      "/assets/images/categories/categories_layout/corrugrated/corrugrated%20(3).png",
-      "/assets/images/categories/categories_layout/corrugrated/corrugrated%20(4).png",
+      "/assets/images/categories/categories_layout/corrugrated/corrugrated (1).png",
+      "/assets/images/categories/categories_layout/corrugrated/corrugrated (2).png",
+      "/assets/images/categories/categories_layout/corrugrated/corrugrated (3).png",
+      "/assets/images/categories/categories_layout/corrugrated/corrugrated (4).png",
     ],
   },
   custom_pouches: {
     description: "Custom pouches with stand-up, zipper, and printed flexible packaging options.",
     images: [
       "/assets/images/categories/categories_layout/pouches/elegant_pouch_packaging_arrangement.png",
-      "/assets/images/categories/categories_layout/pouches/elegant_pouch_packaging_arrangement%20(2).png",
+      "/assets/images/categories/categories_layout/pouches/elegant_pouch_packaging_arrangement (2).png",
     ],
   },
   carry_bags: {
     description: "Custom paper shopping bags, kraft carry bags, and luxury retail bags with branded handles.",
     images: [
-      "/assets/images/categories/categories_layout/shopping_bags/shopping_bags%20(1).png",
-      "/assets/images/categories/categories_layout/shopping_bags/shopping_bags%20(2).png",
-      "/assets/images/categories/categories_layout/shopping_bags/shopping_bags%20(3).png",
+      "/assets/images/categories/categories_layout/shopping_bags/shopping_bags (1).png",
+      "/assets/images/categories/categories_layout/shopping_bags/shopping_bags (2).png",
+      "/assets/images/categories/categories_layout/shopping_bags/shopping_bags (3).png",
     ],
   },
   kraft_boxes: {
     description: "Custom kraft boxes with natural texture and eco-friendly print for sustainable brands.",
     images: [
-      "/assets/images/categories/categories_layout/kraft_paper/kraft_paper%20(1).png",
-      "/assets/images/categories/categories_layout/kraft_paper/kraft_paper%20(2).png",
+      "/assets/images/categories/categories_layout/kraft_paper/kraft_paper (1).png",
+      "/assets/images/categories/categories_layout/kraft_paper/kraft_paper (2).png",
     ],
   },
   labels_and_tags: {
     description: "Custom hang tags, product labels, and seals that keep brand identity consistent.",
     images: [
-      "/assets/images/categories/categories_layout/Labels%20%26%20Stickers/label_stickers%20(1).webp",
-      "/assets/images/categories/categories_layout/Labels%20%26%20Stickers/label_stickers%20(2).webp",
-      "/assets/images/categories/categories_layout/Labels%20%26%20Stickers/label_stickers%20(3).webp",
+      "/assets/images/categories/categories_layout/Labels & Stickers/label_stickers (1).webp",
+      "/assets/images/categories/categories_layout/Labels & Stickers/label_stickers (2).webp",
+      "/assets/images/categories/categories_layout/Labels & Stickers/label_stickers (3).webp",
     ],
   },
   art_card_boxes: {
     description: "Custom folding cartons on art card board with vibrant print, coated stocks, and retail-ready finishing.",
     images: [
-      "/assets/images/categories/categories_layout/art_card/art_card%20(1).webp",
-      "/assets/images/categories/categories_layout/art_card/art_card%20(2).webp",
-      "/assets/images/categories/categories_layout/art_card/art_card%20(3).webp",
+      "/assets/images/categories/categories_layout/art_card/art_card (1).webp",
+      "/assets/images/categories/categories_layout/art_card/art_card (2).webp",
+      "/assets/images/categories/categories_layout/art_card/art_card (3).webp",
     ],
   },
   "christmas-packaging": {
@@ -100,7 +100,7 @@ const DISPLAY: Record<string, CategoryDisplayConfig> = {
     images: [
       "/assets/images/categories/christmas/christmas_sweet_box.png",
       "/assets/images/categories/christmas/christmas_gift_bag.png",
-      "/assets/images/categories/christmas/christmas%20(4).png",
+      "/assets/images/categories/christmas/christmas (4).png",
       "/assets/images/categories/christmas/christmas-wrapping-paper.jpg",
     ],
   },

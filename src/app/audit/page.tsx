@@ -1,11 +1,8 @@
 import type { Metadata } from "next";
 import AuditRequestPage from "@/components/audit/AuditRequestPage";
+import { auditShareMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Packaging Audit Request | Brandsface",
-  description:
-    "Request a packaging audit. Share your current packaging details, goals, and files to receive actionable recommendations.",
-};
+export const metadata: Metadata = auditShareMetadata();
 
 export default function AuditPage() {
   return <AuditRequestPage />;

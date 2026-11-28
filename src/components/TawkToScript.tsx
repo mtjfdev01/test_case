@@ -10,7 +10,7 @@ export default function TawkToScript() {
   useEffect(() => {
     // Mobile: do not load Tawk widget at all.
     // (We keep desktop behavior unchanged.)
-    if (window.matchMedia && !window.matchMedia("(min-width: 768px)").matches) return;
+    if (typeof window !== "undefined" && typeof window.matchMedia === "function" && !window.matchMedia("(min-width: 768px)").matches) return;
     if (document.getElementById(TAWK_SCRIPT_ID)) return;
 
     const s1 = document.createElement("script");

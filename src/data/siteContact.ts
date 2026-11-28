@@ -2,7 +2,7 @@
  * Footer / legal surface copy. Replace with official business details when available.
  */
 export const SITE_ADDRESS_LINES = [
-  "H#L6, Murtaza Town, Wireless gate, Malir karachi.",
+  "Nazimabad, Karachi PK.",
 ] as const;
 
 export const SITE_CONTACT_EMAIL =

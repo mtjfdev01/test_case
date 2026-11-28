@@ -23,11 +23,11 @@ function pdpFromProduct(p: ProductData | undefined) {
 const _CATEGORY_PAGE_CONFIG_RAW: CategoryPageConfig[] = [
     {
       category: "art_card_boxes",
-      cardImage: "/assets/images/categories/categories_layout/art_card/art_card%20(1).webp",
+      cardImage: "/assets/images/categories/categories_layout/art_card/art_card (1).webp",
       bannerImages: [
-        "/assets/images/categories/categories_layout/art_card/art_card%20(1).webp",
-        "/assets/images/categories/categories_layout/art_card/art_card%20(2).webp",
-        "/assets/images/categories/categories_layout/art_card/art_card%20(3).webp",
+        "/assets/images/categories/categories_layout/art_card/art_card (1).webp",
+        "/assets/images/categories/categories_layout/art_card/art_card (2).webp",
+        "/assets/images/categories/categories_layout/art_card/art_card (3).webp",
       ],
       tabs: [
         { id: "all", label: "All" },
@@ -432,11 +432,11 @@ const _CATEGORY_PAGE_CONFIG_RAW: CategoryPageConfig[] = [
     },
     {
       category: "rigid_boxes",
-      cardImage: "/assets/images/categories/categories_layout/rigid_box/rigid_cat_main%20(1).png",
+      cardImage: "/assets/images/categories/categories_layout/rigid_box/rigid_cat_main (1).png",
       bannerImages: [
-        "/assets/images/categories/categories_layout/rigid_box/rigid_cat_main%20(1).png",
-        "/assets/images/categories/categories_layout/rigid_box/rigid_cat_main%20(2).png",
-        "/assets/images/categories/categories_layout/rigid_box/rigid_cat_main%20(3).png",
+        "/assets/images/categories/categories_layout/rigid_box/rigid_cat_main (1).png",
+        "/assets/images/categories/categories_layout/rigid_box/rigid_cat_main (2).png",
+        "/assets/images/categories/categories_layout/rigid_box/rigid_cat_main (3).png",
       ],
       tabs: [
         { id: "all", label: "All" },
@@ -912,11 +912,11 @@ const _CATEGORY_PAGE_CONFIG_RAW: CategoryPageConfig[] = [
     },
     {
       category: "corrugated_boxes",
-      cardImage: "/assets/images/categories/categories_layout/corrugrated/corrugrated%20(1).png",
+      cardImage: "/assets/images/categories/categories_layout/corrugrated/corrugrated (1).png",
       bannerImages: [
-        "/assets/images/categories/categories_layout/corrugrated/corrugrated%20(1).png",
-        "/assets/images/categories/categories_layout/corrugrated/corrugrated%20(2).png",
-        "/assets/images/categories/categories_layout/corrugrated/corrugrated%20(3).png",
+        "/assets/images/categories/categories_layout/corrugrated/corrugrated (1).png",
+        "/assets/images/categories/categories_layout/corrugrated/corrugrated (2).png",
+        "/assets/images/categories/categories_layout/corrugrated/corrugrated (3).png",
       ],
       tabs: [
         { id: "all", label: "All" },
@@ -1352,7 +1352,7 @@ const _CATEGORY_PAGE_CONFIG_RAW: CategoryPageConfig[] = [
       cardImage: "/assets/images/categories/categories_layout/pouches/elegant_pouch_packaging_arrangement.png",
       bannerImages: [
         "/assets/images/categories/categories_layout/pouches/elegant_pouch_packaging_arrangement.png",
-        "/assets/images/categories/categories_layout/pouches/elegant_pouch_packaging_arrangement%20(2).png",
+        "/assets/images/categories/categories_layout/pouches/elegant_pouch_packaging_arrangement (2).png",
         "/assets/images/categories/categories_layout/pouches/elegant_pouch_packaging_arrangement.png",
       ],
       tabs: [
@@ -2627,11 +2627,11 @@ const _CATEGORY_PAGE_CONFIG_RAW: CategoryPageConfig[] = [
     },
     {
       category: "carry_bags",
-      cardImage: "/assets/images/categories/categories_layout/shopping_bags/shopping_bags%20(1).png",
+      cardImage: "/assets/images/categories/categories_layout/shopping_bags/shopping_bags (1).png",
       bannerImages: [
-        "/assets/images/categories/categories_layout/shopping_bags/shopping_bags%20(1).png",
-        "/assets/images/categories/categories_layout/shopping_bags/shopping_bags%20(2).png",
-        "/assets/images/categories/categories_layout/shopping_bags/shopping_bags%20(3).png",
+        "/assets/images/categories/categories_layout/shopping_bags/shopping_bags (1).png",
+        "/assets/images/categories/categories_layout/shopping_bags/shopping_bags (2).png",
+        "/assets/images/categories/categories_layout/shopping_bags/shopping_bags (3).png",
       ],
       tabs: [
         { id: "all", label: "All" },
@@ -3904,11 +3904,11 @@ const _CATEGORY_PAGE_CONFIG_RAW: CategoryPageConfig[] = [
     },
     {
       category: "kraft_boxes",
-      cardImage: "/assets/images/categories/categories_layout/kraft_paper/kraft_paper%20(1).png",
+      cardImage: "/assets/images/categories/categories_layout/kraft_paper/kraft_paper (1).png",
       bannerImages: [
-        "/assets/images/categories/categories_layout/kraft_paper/kraft_paper%20(1).png",
-        "/assets/images/categories/categories_layout/kraft_paper/kraft_paper%20(2).png",
-        "/assets/images/categories/categories_layout/kraft_paper/kraft_paper%20(1).png",
+        "/assets/images/categories/categories_layout/kraft_paper/kraft_paper (1).png",
+        "/assets/images/categories/categories_layout/kraft_paper/kraft_paper (2).png",
+        "/assets/images/categories/categories_layout/kraft_paper/kraft_paper (1).png",
       ],
       tabs: [
         { id: "all", label: "All" },
@@ -4341,11 +4341,11 @@ const _CATEGORY_PAGE_CONFIG_RAW: CategoryPageConfig[] = [
     },
     {
       category: "labels_and_tags",
-      cardImage: "/assets/images/categories/categories_layout/Labels%20%26%20Stickers/label_stickers%20(1).webp",
+      cardImage: "/assets/images/categories/categories_layout/Labels & Stickers/label_stickers (1).webp",
       bannerImages: [
-              "/assets/images/categories/categories_layout/Labels%20%26%20Stickers/label_stickers%20(1).webp",
-              "/assets/images/categories/categories_layout/Labels%20%26%20Stickers/label_stickers%20(2).webp",
-              "/assets/images/categories/categories_layout/Labels%20%26%20Stickers/label_stickers%20(3).webp"
+              "/assets/images/categories/categories_layout/Labels & Stickers/label_stickers (1).webp",
+              "/assets/images/categories/categories_layout/Labels & Stickers/label_stickers (2).webp",
+              "/assets/images/categories/categories_layout/Labels & Stickers/label_stickers (3).webp"
       ],
       tabs: [
         { id: "all", label: "All" },

@@ -40,10 +40,23 @@ export default function AnimateOnScroll({
     const el = ref.current;
     if (!el) return;
 
+    if (typeof window === "undefined") return;
+
     // Respect prefers-reduced-motion
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (mq.matches) {
-      el.classList.remove("anim-ready");
+    if (typeof window.matchMedia === "function") {
+      try {
+        const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
+        if (mq.matches) {
+          el.classList.remove("anim-ready");
+          return;
+        }
+      } catch {
+        // ignore
+      }
+    }
+
+    if (typeof IntersectionObserver === "undefined") {
+      el.classList.add("anim-visible");
       return;
     }
 

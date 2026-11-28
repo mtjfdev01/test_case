@@ -18,7 +18,6 @@ These are the URLs listed in the sitemap (the set we ask crawlers to index). Rob
 - https://www.Brandsface.com/quote
 - https://www.Brandsface.com/audit
 - https://www.Brandsface.com/studio
-- https://www.Brandsface.com/case-studies
 - https://www.Brandsface.com/support
 - https://www.Brandsface.com/sale
 - https://www.Brandsface.com/privacy-policy

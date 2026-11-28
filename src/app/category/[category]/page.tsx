@@ -56,9 +56,7 @@ export default async function CategoryHubPage({
           }}
         />
       ) : null}
-      <Suspense fallback={<PageLoader overlay />}>
-        <SaleCategoryClient categorySlug={canonical} />
-      </Suspense>
+      <SaleCategoryClient categorySlug={canonical} />
     </>
   );
 }

@@ -97,11 +97,11 @@ export default function CategoryGridCard({ item }: Props) {
                 <div className="relative h-full w-full">
                   <Image
                     src={src}
-                    alt=""
+                    alt={`${item.title} - custom packaging ${idx + 1}`}
                     fill
                     sizes="(max-width: 640px) 92vw, (max-width: 1024px) 50vw, 25vw"
-                    quality={90}
-                    loading="eager"
+                    quality={75}
+                    loading="lazy"
                     className="object-cover"
                   />
                 </div>

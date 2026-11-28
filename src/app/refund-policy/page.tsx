@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import PolicyPageLayout from "@/components/legal/PolicyPageLayout";
 import { LEGAL_DOCS_LAST_UPDATED } from "@/data/siteContact";
+import { legalDocShareMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Refund Policy | Brandsface",
-  description: "Refunds, cancellations, and credits for Brandsface packaging orders.",
-};
+export const metadata: Metadata = legalDocShareMetadata(
+  "/refund-policy",
+  "Refund Policy",
+  "Refunds, cancellations, and credits for Brandsface custom packaging orders.",
+);
 
 export default function RefundPolicyPage() {
   return (

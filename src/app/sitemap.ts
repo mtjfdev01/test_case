@@ -4,7 +4,7 @@ import { categoryHubPath } from "@/lib/routes";
 
 function siteOrigin(): string {
   const fromEnv = process.env.NEXT_PUBLIC_APP_URL?.replace(/\/$/, "").trim();
-  return fromEnv || "https://www.Brandsface.com";
+  return fromEnv || "https://www.brandsface.com";
 }
 
 /** Public marketing + category hubs + a few flagship PDPs per category. */
@@ -19,8 +19,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/quote",
     "/thank-you",
     "/audit",
-    "/studio",
-    "/case-studies",
     "/support",
     "/sale",
     "/privacy-policy",

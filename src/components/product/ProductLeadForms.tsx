@@ -239,12 +239,6 @@ const ProductLeadForms = forwardRef<ProductLeadFormsHandle, Props>(function Prod
 
   return (
     <div ref={rootRef} id="pdp-order-section" className="space-y-1 scroll-mt-28">
-      <Collapsible open={!showActions}>
-        <p className={`pb-1 text-xs leading-relaxed ${textSoft}`}>
-          Order actions will appear here when this section is available.
-        </p>
-      </Collapsible>
-
       <Collapsible open={showActions}>
         <div className="space-y-1">
           {message && (

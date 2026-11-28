@@ -6,14 +6,14 @@ import OptionCard from "@/components/quote/OptionCard";
 import PageHero from "@/components/hero/PageHero";
 
 const PRODUCT_CATEGORIES = [
-  "Christmas Packaging",
-  "Art Card",
+  "Folding Cartons",
+  "Rigid Boxes",
   "Corrugated Boxes",
   "Custom Pouches",
-  "Gift Boxes",
   "Kraft Boxes",
+  "Carry Bags",
   "Labels & Tags",
-  "Rigid Boxes",
+  "Christmas Packaging",
   "Other",
 ];
 

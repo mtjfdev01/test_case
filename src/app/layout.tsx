@@ -6,7 +6,7 @@ import WhatsAppChatFab from '@/components/WhatsAppChatFab';
 import SiteHeader from '@/components/nav/SiteHeader';
 import MobileQuoteTab from '@/components/nav/MobileQuoteTab';
 import NavigationLoader from '@/components/common/NavigationLoader';
-import { homeShareMetadata, siteOrigin } from '@/lib/seo';
+import { homeShareMetadata, organizationAndLocalBusinessJsonLd, siteOrigin } from '@/lib/seo';
 import './globals.css';
 
 const inter = Inter({ subsets: ['latin'] });
@@ -20,11 +20,18 @@ const playfair = Playfair_Display({
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
+  maximumScale: 5,
+  themeColor: '#132f2b',
 };
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteOrigin()),
-  ...homeShareMetadata(),
+  title: {
+    default: "Brandsface | Custom Packaging Solutions for USA Businesses",
+    template: "%s",
+  },
+  description:
+    "Brandsface is a custom packaging company serving brands across the USA with custom boxes, rigid boxes, folding cartons, pouches, and printed packaging.",
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: '48x48' },
@@ -56,6 +63,12 @@ export default function RootLayout({
             gtag('config', 'AW-18488186746');
           `}
         </Script>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(organizationAndLocalBusinessJsonLd()),
+          }}
+        />
       </head>
       <body className={`${inter.className} ${playfair.variable}`}>
         <NavigationLoader />

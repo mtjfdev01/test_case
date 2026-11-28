@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import PolicyPageLayout from "@/components/legal/PolicyPageLayout";
 import { LEGAL_DOCS_LAST_UPDATED } from "@/data/siteContact";
+import { legalDocShareMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Whistleblowing Policy | Brandsface",
-  description: "How to report concerns safely and confidentially at Brandsface.",
-};
+export const metadata: Metadata = legalDocShareMetadata(
+  "/whistleblowing-policy",
+  "Whistleblowing Policy",
+  "How to report concerns safely, ethically, and confidentially at Brandsface.",
+);
 
 export default function WhistleblowingPolicyPage() {
   return (

@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import PolicyPageLayout from "@/components/legal/PolicyPageLayout";
 import { LEGAL_DOCS_LAST_UPDATED } from "@/data/siteContact";
+import { legalDocShareMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy | Brandsface",
-  description: "How Brandsface collects, uses, and protects your information.",
-};
+export const metadata: Metadata = legalDocShareMetadata(
+  "/privacy-policy",
+  "Privacy Policy",
+  "How Brandsface collects, uses, and protects your personal and business information.",
+);
 
 export default function PrivacyPolicyPage() {
   return (

@@ -1,34 +1,15 @@
-"use client";
-
-import { useCallback, useState } from "react";
-import dynamic from "next/dynamic";
+import type { Metadata } from "next";
+import { homeShareMetadata } from "@/lib/seo";
 import HomeHero from "@/components/home/HomeHero";
-import PageLoader from "@/components/common/PageLoader";
-import Loader from "@/components/common/Loader";
+import HomeBelowHero from "@/components/home/HomeBelowHero";
 
-const HomeBelowHero = dynamic(() => import("@/components/home/HomeBelowHero"), {
-  loading: () => (
-    <div className="flex min-h-[40vh] items-center justify-center bg-[var(--color-page-bg)]">
-      <Loader tone="onLight" size={0.75} />
-    </div>
-  ),
-});
+export const metadata: Metadata = homeShareMetadata();
 
 export default function HomePage() {
-  const [productQuery, setProductQuery] = useState("");
-  const [heroReady, setHeroReady] = useState(false);
-  const handleHeroReady = useCallback(() => setHeroReady(true), []);
-
   return (
     <main className="relative w-full max-w-full overflow-x-clip bg-[var(--color-page-bg)]">
-      {!heroReady && <PageLoader overlay />}
-      <HomeHero onReady={handleHeroReady} />
-      {heroReady && (
-        <HomeBelowHero
-          productQuery={productQuery}
-          onProductQueryChange={setProductQuery}
-        />
-      )}
+      <HomeHero />
+      <HomeBelowHero />
     </main>
   );
 }

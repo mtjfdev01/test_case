@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import PolicyPageLayout from "@/components/legal/PolicyPageLayout";
 import { LEGAL_DOCS_LAST_UPDATED } from "@/data/siteContact";
+import { legalDocShareMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Terms & Conditions | Brandsface",
-  description: "Terms governing use of the Brandsface website and services.",
-};
+export const metadata: Metadata = legalDocShareMetadata(
+  "/terms-and-conditions",
+  "Terms & Conditions",
+  "Terms governing use of the Brandsface website, custom packaging orders, and services.",
+);
 
 export default function TermsAndConditionsPage() {
   return (

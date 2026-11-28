@@ -27,6 +27,10 @@ export default function MobileQuoteTab() {
     }
 
     setHeroBlocking(true);
+    if (typeof IntersectionObserver === "undefined") {
+      setHeroBlocking(false);
+      return;
+    }
     let cancelled = false;
     let observer: IntersectionObserver | null = null;
     let poll: number | undefined;
@@ -63,12 +67,7 @@ export default function MobileQuoteTab() {
     <Link
       href="/quote"
       aria-label="Request a Quote"
-      className="fixed right-0 z-[10040] flex items-center justify-center rounded-l-full border border-r-0 border-[#1dd1a1] bg-[var(--dark-primary-green)] px-2.5 py-5 text-sm font-bold tracking-wide text-white md:hidden print:hidden"
-      style={{
-        top: "50svh",
-        transform: "translateY(-50%)",
-        marginRight: "env(safe-area-inset-right, 0px)",
-      }}
+      className="fixed right-0 z-[10040] safe-area-quote-tab flex items-center justify-center rounded-l-full border border-r-0 border-[#1dd1a1] bg-[var(--dark-primary-green)] px-2.5 py-5 text-sm font-bold tracking-wide text-white md:hidden print:hidden"
     >
       <span className="select-none [writing-mode:vertical-rl] rotate-180">Request a Quote</span>
     </Link>

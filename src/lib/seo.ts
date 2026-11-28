@@ -8,14 +8,20 @@ import {
 
 export function siteOrigin(): string {
   const fromEnv = process.env.NEXT_PUBLIC_APP_URL?.replace(/\/$/, "").trim();
-  return fromEnv || "https://www.Brandsface.com";
+  return fromEnv || "https://www.brandsface.com";
 }
 
 function encodeAssetPath(src: string): string {
   if (!src.startsWith("/")) return src;
+  let decoded = src;
+  try {
+    decoded = decodeURI(src);
+  } catch {
+    // ignore
+  }
   return (
     "/" +
-    src
+    decoded
       .slice(1)
       .split("/")
       .filter(Boolean)
@@ -58,7 +64,7 @@ const ABOUT_SEO: SeoCopy = {
 const HOME_SEO: SeoCopy = {
   title: "Brandsface | Custom Packaging Solutions for USA Businesses",
   description:
-    "Looking for the best packaging company in the USA? Brandsface is a custom packaging company serving brands across the USA with custom boxes, rigid boxes, and printed packaging.",
+    "Brandsface is a custom packaging company serving brands across the USA with custom boxes, rigid boxes, folding cartons, pouches, and printed packaging.",
   keywords: [
     "best packaging company in USA",
     "packaging company USA",
@@ -208,7 +214,7 @@ const PRODUCT_SEO: Record<string, SeoCopy> = {
   "christmas-chocolate-boxes": {
     title: "Christmas Chocolate Boxes | Brandsface",
     description:
-      "Christmas chocolate boxes and luxury holiday packs. Premium custom packaging for beauty-adjacent gifting and confectionery brands in the USA.",
+      "Christmas chocolate boxes and luxury holiday confectionery packs. Custom printed packaging for chocolates, sweets, and festive gifts across the USA.",
   },
   "custom-christmas-gift-tags": {
     title: "Custom Christmas Gift Tags | Brandsface",
@@ -265,6 +271,8 @@ function toMetadata(card: ShareCard): Metadata {
         {
           url: absoluteUrl(card.image),
           alt: card.title,
+          width: 1200,
+          height: 630,
         },
       ]
     : undefined;
@@ -272,10 +280,10 @@ function toMetadata(card: ShareCard): Metadata {
   return {
     title: card.title,
     description: card.description,
-    keywords: card.keywords,
     alternates: { canonical: card.url },
     openGraph: {
       type: "website",
+      locale: "en_US",
       siteName: "Brandsface",
       title: card.title,
       description: card.description,
@@ -287,6 +295,8 @@ function toMetadata(card: ShareCard): Metadata {
       title: card.title,
       description: card.description,
       images: images?.map((img) => img.url),
+      creator: "@Brandsface",
+      site: "@Brandsface",
     },
   };
 }
@@ -331,9 +341,59 @@ export function thankYouShareMetadata(): Metadata {
     title: THANK_YOU_SEO.title,
     description: THANK_YOU_SEO.description,
     url: absoluteUrl("/thank-you"),
-    image: "/assets/images/home_hero/v3-desktop-folding.png",
-    keywords: THANK_YOU_SEO.keywords,
+    image: "/assets/images/home_hero/v3-desktop-folding.webp",
   });
+}
+
+export function quoteShareMetadata(): Metadata {
+  return toMetadata({
+    title: "Get a Custom Packaging Quote | Brandsface",
+    description:
+      "Request a custom packaging quote from Brandsface. Fast turnaround on custom boxes, rigid boxes, folding cartons, and printed packaging for USA brands.",
+    url: absoluteUrl("/quote"),
+    image: "/assets/images/home_hero/v3-desktop-folding.webp",
+  });
+}
+
+export function catalogShareMetadata(): Metadata {
+  return toMetadata({
+    title: "Custom Packaging Catalog | Boxes, Bags & Pouches | Brandsface",
+    description:
+      "Explore Brandsface's custom packaging catalog: folding cartons, luxury rigid boxes, corrugated shipping mailers, pouches, and kraft retail packaging.",
+    url: absoluteUrl("/catalog"),
+    image: "/assets/images/home_hero/v3-desktop-collection.webp",
+  });
+}
+
+export function auditShareMetadata(): Metadata {
+  return toMetadata({
+    title: "Free Packaging Audit | Structural & Cost Review | Brandsface",
+    description:
+      "Request a free packaging audit from Brandsface. We analyze your box structure, materials, unboxing experience, and shipping efficiency for USA brands.",
+    url: absoluteUrl("/audit"),
+    image: "/assets/images/pages/about/values-strategy.png",
+  });
+}
+
+export function supportShareMetadata(): Metadata {
+  return toMetadata({
+    title: "Customer Support & Project Help | Brandsface",
+    description:
+      "Get in touch with Brandsface support for quote updates, dieline templates, artwork requirements, or order tracking.",
+    url: absoluteUrl("/support"),
+    image: "/assets/images/hero_main.png",
+  });
+}
+
+export function legalDocShareMetadata(path: string, title: string, description: string): Metadata {
+  return {
+    ...toMetadata({
+      title: `${title} | Brandsface`,
+      description,
+      url: absoluteUrl(path),
+    }),
+    robots: { index: false, follow: true },
+  };
 }
 
 export function categoryShareMetadata(categorySlug: string): Metadata {
@@ -362,7 +422,6 @@ export function productShareMetadata(
   const cfg = categorySlug ? getCategoryPageConfig(categorySlug) : undefined;
   const teaser = cfg?.products.find((p) => p.slug === slug);
   const image = product.images?.[0] || teaser?.cardImage || cfg?.cardImage;
-  const featured = new Set(getSitemapFeaturedProductSlugs());
   return {
     ...toMetadata({
       title,
@@ -371,9 +430,7 @@ export function productShareMetadata(
       image,
       keywords: categorySlug ? CATEGORY_SEO[categorySlug]?.keywords : undefined,
     }),
-    robots: featured.has(slug)
-      ? { index: true, follow: true }
-      : { index: false, follow: true },
+    robots: { index: true, follow: true },
   };
 }
 
@@ -395,5 +452,69 @@ export function faqPageJsonLd(
         text: faq.answer,
       },
     })),
+  };
+}
+
+export function organizationAndLocalBusinessJsonLd() {
+  const origin = siteOrigin();
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["Organization", "LocalBusiness"],
+        "@id": `${origin}/#organization`,
+        name: "Brandsface",
+        url: origin,
+        logo: {
+          "@type": "ImageObject",
+          url: `${origin}/assets/images/logos/logo.png`,
+          width: 228,
+          height: 48,
+        },
+        image: `${origin}/assets/images/home_hero/v3-desktop-folding.webp`,
+        description:
+          "Custom packaging company serving brands across the USA with custom boxes, rigid boxes, folding cartons, pouches, and printed packaging.",
+        telephone: "+92 300 0337680",
+        email: "info@Brandsface.com",
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "Nazimabad",
+          addressLocality: "Karachi",
+          addressCountry: "PK",
+        },
+        contactPoint: [
+          {
+            "@type": "ContactPoint",
+            telephone: "+1 603 825 0565",
+            contactType: "customer service",
+            areaServed: "US",
+            availableLanguage: ["English"],
+          },
+          {
+            "@type": "ContactPoint",
+            telephone: "+92 300 0337680",
+            contactType: "sales",
+            areaServed: ["US", "PK"],
+            availableLanguage: ["English", "Urdu"],
+          },
+        ],
+        sameAs: [
+          "https://www.instagram.com/brands.face?igsh=OWRuZnpxdmt0YmJn",
+          "https://www.tiktok.com/@Brandsface?_r=1&_t=ZS-94Z4BX3eAku",
+          "https://www.linkedin.com/company/brands-face/",
+        ],
+        priceRange: "$$",
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${origin}/#website`,
+        url: origin,
+        name: "Brandsface",
+        description: "Custom packaging company serving brands across the USA.",
+        publisher: {
+          "@id": `${origin}/#organization`,
+        },
+      },
+    ],
   };
 }

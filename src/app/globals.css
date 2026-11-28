@@ -2,6 +2,18 @@
 @tailwind components;
 @tailwind utilities;
 
+.safe-area-fab {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+
+.safe-area-quote-tab {
+  top: 50svh;
+  transform: translateY(-50%);
+  margin-right: env(safe-area-inset-right, 0px);
+}
+
 /* ── Design Tokens (CSS Custom Properties) ── */
 :root {
   /* ── Brand palette ── */

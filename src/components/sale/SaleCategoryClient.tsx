@@ -1,11 +1,10 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { Suspense, useCallback, useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import CategoryPageHero from "@/components/hero/CategoryPageHero";
 import IndustryPackagingSlider from "@/components/common/IndustryPackagingSlider";
 import WhyChooseUs, { type FeatureCard } from "@/components/common/WhyChooseUs";
-// import AdvanceStudioShowCase from "@/components/common/AdvanceStudioShowCase";
 import Footer from "@/components/home/Footer";
 import QuickQuoteHeroSection from "@/components/home/QuickQuoteHeroSection";
 import PackagingInfoTabs from "@/components/sale/PackagingInfoTabs";
@@ -64,17 +63,33 @@ const whyFeatures: FeatureCard[] = [
 "We craft memorable packaging experiences that boost repeat purchases and word-of-mouth."  },
 ];
 
+function TabParamListener({
+  validTabs,
+  onTabChange,
+}: {
+  validTabs: string[];
+  onTabChange: (tab: string) => void;
+}) {
+  const searchParams = useSearchParams();
+  const tabFromUrl = searchParams.get("tab");
+  useEffect(() => {
+    if (tabFromUrl && validTabs.includes(tabFromUrl)) {
+      onTabChange(tabFromUrl);
+    }
+  }, [tabFromUrl, validTabs, onTabChange]);
+  return null;
+}
+
 type Props = {
   categorySlug: string;
 };
 
 export default function SaleCategoryClient({ categorySlug }: Props) {
-  const searchParams = useSearchParams();
-  const tabFromUrl = searchParams.get("tab");
-
   const canonical = resolveCategorySlug(categorySlug);
   const card = HOME_CARDS.find((c) => c.category === canonical);
   const config = canonical ? getCategoryPageConfig(canonical) : undefined;
+
+  const validTabIds = useMemo(() => (config?.tabs ?? []).map((t) => t.id), [config?.tabs]);
 
   const defaultTabId = useMemo(() => {
     const tabs = config?.tabs ?? [];
@@ -86,34 +101,23 @@ export default function SaleCategoryClient({ categorySlug }: Props) {
     const firstNonAll = tabs.find((t) => t.id !== CATEGORY_TAB_ALL_ID)?.id;
     return firstNonAll ?? tabs[0]?.id ?? CATEGORY_TAB_ALL_ID;
   }, [config?.tabs]);
+
   const [activeTabId, setActiveTabId] = useState(defaultTabId);
   const [displayTabId, setDisplayTabId] = useState(defaultTabId);
   const [panelVisible, setPanelVisible] = useState(true);
 
   const hasProductTabs = Boolean(config?.tabs && config.tabs.length > 0);
 
-  useEffect(() => {
-    const tabs = config?.tabs ?? [];
-    if (
-      tabFromUrl &&
-      tabs.length > 0 &&
-      tabs.some((t) => t.id === tabFromUrl)
-    ) {
-      setActiveTabId(tabFromUrl);
-      setDisplayTabId(tabFromUrl);
-      setPanelVisible(true);
-      return;
-    }
-    const initial = defaultTabId;
-    setActiveTabId(initial);
-    setDisplayTabId(initial);
+  const handleTabUrlChange = useCallback((tab: string) => {
+    setActiveTabId(tab);
+    setDisplayTabId(tab);
     setPanelVisible(true);
-  }, [canonical, defaultTabId, config?.tabs, tabFromUrl]);
+  }, []);
 
   useEffect(() => {
     if (!hasProductTabs) return;
     if (activeTabId === displayTabId) return;
-    if (typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    if (typeof window !== "undefined" && typeof window.matchMedia === "function" && window.matchMedia("(prefers-reduced-motion: reduce)")?.matches) {
       setDisplayTabId(activeTabId);
       return;
     }
@@ -137,9 +141,8 @@ export default function SaleCategoryClient({ categorySlug }: Props) {
       return teasersToIndustryItems(config.products);
     }
     const filtered = filterTeasersByTab(config.products, config.tabs, displayTabId);
-    const preserveTabInProductLinks = displayTabId !== defaultTabId;
-    return teasersToIndustryItems(filtered, preserveTabInProductLinks ? { fromTab: displayTabId } : undefined);
-  }, [config, defaultTabId, displayTabId]);
+    return teasersToIndustryItems(filtered);
+  }, [config, displayTabId]);
 
   const categoryFaqs = useMemo(() => (canonical ? getCategoryHubFaqs(canonical) : []), [canonical]);
 
@@ -147,6 +150,9 @@ export default function SaleCategoryClient({ categorySlug }: Props) {
 
   return (
     <main className="min-h-screen bg-[var(--color-page-bg)]">
+      <Suspense fallback={null}>
+        <TabParamListener validTabs={validTabIds} onTabChange={handleTabUrlChange} />
+      </Suspense>
       <CategoryPageHero categorySlug={canonical} />
 
       {config?.tabs && config.tabs.length > 0 && (
@@ -189,7 +195,6 @@ export default function SaleCategoryClient({ categorySlug }: Props) {
         </div>
       )}
 
-      {/* <AdvanceStudioShowCase /> */}
       <PackagingInfoTabs />
       <WhyChooseUs
         heading="Why Choose Brandsface?"

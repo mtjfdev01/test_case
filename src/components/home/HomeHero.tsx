@@ -36,8 +36,8 @@ const HERO_SLIDES: HeroSlide[] = [
   {
     id: "folding-cartons",
     headingTag: "h1",
-    mobileSrc: "/assets/images/home_hero/v3-mobile-folding.png",
-    desktopSrc: "/assets/images/home_hero/v3-desktop-folding.png",
+    mobileSrc: "/assets/images/home_hero/v3-mobile-folding.webp",
+    desktopSrc: "/assets/images/home_hero/v3-desktop-folding.webp",
     imageAlt:
       "Custom folding carton assortment — gable boxes, pillow packs, tuck ends, open printed interiors, and foil-accent retail cartons in forest green gold ivory and navy",
     eyebrow: "Custom Folding Cartons",
@@ -51,8 +51,8 @@ const HERO_SLIDES: HeroSlide[] = [
   {
     id: "christmas",
     headingTag: "h2",
-    mobileSrc: "/assets/images/home_hero/v3-mobile-christmas.png",
-    desktopSrc: "/assets/images/home_hero/v3-desktop-christmas.png",
+    mobileSrc: "/assets/images/home_hero/v3-mobile-christmas.webp",
+    desktopSrc: "/assets/images/home_hero/v3-desktop-christmas.webp",
     imageAlt: "Four Christmas packaging products: gift bag, wrapping paper, sweet box, and folding carton",
     eyebrow: "Custom Christmas Packaging",
     title: "Christmas Gift Boxes",
@@ -65,8 +65,8 @@ const HERO_SLIDES: HeroSlide[] = [
   {
     id: "rigid",
     headingTag: "h2",
-    mobileSrc: "/assets/images/home_hero/v3-mobile-rigid.png",
-    desktopSrc: "/assets/images/home_hero/v3-desktop-rigid.png",
+    mobileSrc: "/assets/images/home_hero/v3-mobile-rigid.webp",
+    desktopSrc: "/assets/images/home_hero/v3-desktop-rigid.webp",
     imageAlt: "Four premium rigid boxes: foam insert, velvet, divider, and printed magnetic",
     eyebrow: "Custom Rigid Boxes",
     title: "Inserts, Velvet",
@@ -79,8 +79,8 @@ const HERO_SLIDES: HeroSlide[] = [
   {
     id: "collection",
     headingTag: "h2",
-    mobileSrc: "/assets/images/home_hero/v3-mobile-collection.png",
-    desktopSrc: "/assets/images/home_hero/v3-desktop-collection.png",
+    mobileSrc: "/assets/images/home_hero/v3-mobile-collection.webp",
+    desktopSrc: "/assets/images/home_hero/v3-desktop-collection.webp",
     imageAlt: "Kraft window pouch, folding carton food packs, carry bag, kraft box, and hang tags",
     eyebrow: "Custom Packaging Company",
     title: "Boxes, Bags",
@@ -102,8 +102,14 @@ function preloadImage(src: string): Promise<void> {
 }
 
 function getViewportHeroSrc(slide: HeroSlide): string {
-  if (typeof window !== "undefined" && window.matchMedia("(max-width: 1023px)").matches) {
-    return slide.mobileSrc;
+  if (typeof window !== "undefined" && typeof window.matchMedia === "function") {
+    try {
+      if (window.matchMedia("(max-width: 1023px)").matches) {
+        return slide.mobileSrc;
+      }
+    } catch {
+      // fallback to desktop
+    }
   }
   return slide.desktopSrc;
 }
@@ -116,11 +122,24 @@ function useIsDesktop() {
   const [isDesktop, setIsDesktop] = useState<boolean | null>(null);
 
   useEffect(() => {
-    const mq = window.matchMedia("(min-width: 1024px)");
-    const sync = () => setIsDesktop(mq.matches);
-    sync();
-    mq.addEventListener("change", sync);
-    return () => mq.removeEventListener("change", sync);
+    if (typeof window === "undefined" || typeof window.matchMedia !== "function") {
+      setIsDesktop(true);
+      return;
+    }
+    try {
+      const mq = window.matchMedia("(min-width: 1024px)");
+      const sync = () => setIsDesktop(mq.matches);
+      sync();
+      if (typeof mq.addEventListener === "function") {
+        mq.addEventListener("change", sync);
+        return () => mq.removeEventListener("change", sync);
+      } else if (typeof mq.addListener === "function") {
+        mq.addListener(sync);
+        return () => mq.removeListener(sync);
+      }
+    } catch {
+      setIsDesktop(true);
+    }
   }, []);
 
   return isDesktop;
@@ -152,7 +171,7 @@ function HeroSlidePhoto({
           height={1100}
           priority={priority}
           loading={priority ? "eager" : "lazy"}
-          quality={90}
+          quality={82}
           sizes="100vw"
           className={
             isDesktop === null
@@ -169,7 +188,7 @@ function HeroSlidePhoto({
           fill
           priority={priority}
           loading={priority ? "eager" : "lazy"}
-          quality={90}
+          quality={82}
           sizes="100vw"
           className={
             isDesktop === null
@@ -275,32 +294,12 @@ export default function HomeHero({ onReady }: HomeHeroProps) {
   const mobileAutoHeight = isDesktop !== true;
 
   useEffect(() => {
-    let cancelled = false;
-    let didNotify = false;
-    let restTimer = 0;
-    const finish = () => {
-      if (cancelled || didNotify) return;
-      didNotify = true;
-      onReady?.();
-      window.setTimeout(() => swiperRef.current?.autoplay?.start(), 400);
-
-      const startRest = () => {
-        if (cancelled) return;
-        setLoadRest(true);
-        HERO_SLIDES.slice(1).forEach((item) => {
-          void preloadImage(getViewportHeroSrc(item));
-        });
-      };
-
-      restTimer = window.setTimeout(startRest, 500);
-    };
-
-    const maxTimer = window.setTimeout(finish, HERO_READY_MAX_MS);
-    void Promise.all(getHeroAssetUrls().map(preloadImage)).then(finish);
+    onReady?.();
+    const autoplayTimer = window.setTimeout(() => swiperRef.current?.autoplay?.start(), 600);
+    const restTimer = window.setTimeout(() => setLoadRest(true), 800);
 
     return () => {
-      cancelled = true;
-      window.clearTimeout(maxTimer);
+      window.clearTimeout(autoplayTimer);
       window.clearTimeout(restTimer);
     };
   }, [onReady]);

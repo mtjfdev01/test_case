@@ -28,8 +28,7 @@ const FOOTER_ACCENT = "var(--light-green)";
 
 const COMPANY = [
   { label: "About us", href: "/about" },
-  { label: "Services", href: defaultCategoryHubPath() },
-  { label: "Case studies", href: "/case-studies" },
+  { label: "Services", href: "/catalog" },
   { label: "Our process", href: "/#how-it-works" },
   { label: "Get Quote", href: "/quote" },
 ];

@@ -17,7 +17,7 @@ const CATEGORY_INFO_TABS = [
   { id: "shipping", label: "Shipping", icon: <InfoTabIconShipping /> },
 ] as const;
 
-const FINISHING_BASE = "/assets/images/finishing%20materials";
+const FINISHING_BASE = "/assets/images/finishing materials";
 
 type MediaSlide = { src: string; label: string };
 
@@ -170,7 +170,7 @@ const PAPER_SLIDES: MediaSlide[] = [
 
 const SHIPPING_SLIDES: MediaSlide[] = [
   { src: `${FINISHING_BASE}/download.svg`, label: "Shipping partner" },
-  { src: `${FINISHING_BASE}/download%20(1).svg`, label: "Shipping partner" },
+  { src: `${FINISHING_BASE}/download (1).svg`, label: "Shipping partner" },
   { src: `${FINISHING_BASE}/ups.png`, label: "UPS" },
 ];
 
