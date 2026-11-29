@@ -30,7 +30,14 @@ export default function Loader({
         <span className={styles.glow} />
         <span className={styles.ring} />
         <span className={styles.ringInner} />
-        <img src={LIGHT_SRC} alt="" className={styles.light} />
+        <img
+          src={LIGHT_SRC}
+          alt=""
+          className={styles.light}
+          loading="lazy"
+          decoding="async"
+          fetchPriority="low"
+        />
       </span>
       <span className={styles.label}>{label}</span>
     </span>

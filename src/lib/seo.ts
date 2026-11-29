@@ -62,9 +62,9 @@ const ABOUT_SEO: SeoCopy = {
 };
 
 const HOME_SEO: SeoCopy = {
-  title: "Brandsface | Custom Packaging Solutions for USA Businesses",
+  title: "Custom Printed Boxes & Packaging for U.S. Brands | BrandsFace",
   description:
-    "Brandsface is a custom packaging company serving brands across the USA with custom boxes, rigid boxes, folding cartons, pouches, and printed packaging.",
+    "Get custom printed boxes and packaging for your U.S. business. Explore folding cartons, rigid gift boxes, corrugated mailers, and pouches. Request a quote.",
   keywords: [
     "best packaging company in USA",
     "packaging company USA",

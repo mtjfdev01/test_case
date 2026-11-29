@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
-import { Inter, Playfair_Display } from 'next/font/google';
+import { Playfair_Display, Source_Sans_3 } from 'next/font/google';
 import TawkToScript from '@/components/TawkToScript';
 import WhatsAppChatFab from '@/components/WhatsAppChatFab';
 import SiteHeader from '@/components/nav/SiteHeader';
@@ -9,7 +9,12 @@ import NavigationLoader from '@/components/common/NavigationLoader';
 import { homeShareMetadata, organizationAndLocalBusinessJsonLd, siteOrigin } from '@/lib/seo';
 import './globals.css';
 
-const inter = Inter({ subsets: ['latin'] });
+const sourceSans = Source_Sans_3({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-sans',
+  display: 'swap',
+});
 const playfair = Playfair_Display({
   subsets: ['latin'],
   weight: ['600', '700', '800', '900'],
@@ -27,11 +32,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteOrigin()),
   title: {
-    default: "Brandsface | Custom Packaging Solutions for USA Businesses",
+    default: "Custom Printed Boxes & Packaging for U.S. Brands | BrandsFace",
     template: "%s",
   },
   description:
-    "Brandsface is a custom packaging company serving brands across the USA with custom boxes, rigid boxes, folding cartons, pouches, and printed packaging.",
+    "Get custom printed boxes and packaging for your U.S. business. Explore folding cartons, rigid gift boxes, corrugated mailers, and pouches. Request a quote.",
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: '48x48' },
@@ -48,7 +53,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
         {/* Google tag (gtag.js) */}
         <Script
@@ -70,7 +75,10 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={`${inter.className} ${playfair.variable}`}>
+      <body
+        suppressHydrationWarning
+        className={`${sourceSans.className} ${sourceSans.variable} ${playfair.variable}`}
+      >
         <NavigationLoader />
         <SiteHeader />
         {children}
