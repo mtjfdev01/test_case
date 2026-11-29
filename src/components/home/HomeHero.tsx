@@ -86,8 +86,8 @@ function HeroSlidePhoto({ item }: { item: HeroSlide }) {
           sizes="(max-width: 1023px) 100vw, 0px"
           className={
             isDesktop === null
-              ? "h-full w-full object-contain object-center lg:hidden"
-              : "h-full w-full object-contain object-center"
+              ? "h-full w-full object-cover object-center lg:hidden"
+              : "h-full w-full object-cover object-center"
           }
         />
       ) : null}
@@ -101,8 +101,8 @@ function HeroSlidePhoto({ item }: { item: HeroSlide }) {
           sizes="(min-width: 1024px) 70vw, 100vw"
           className={
             isDesktop === null
-              ? "hidden h-full w-full object-contain object-center lg:block"
-              : "h-full w-full object-contain object-center"
+              ? "hidden h-full w-full object-cover object-center lg:block"
+              : "h-full w-full object-cover object-center"
           }
         />
       ) : null}
@@ -214,9 +214,9 @@ export default function HomeHero({ onReady }: HomeHeroProps) {
       id="home-hero"
       className="relative w-full max-w-full bg-[var(--color-page-bg)] px-1.5 pb-3 pt-2 sm:px-2.5 sm:pb-4 sm:pt-3 lg:px-3 lg:pb-5 lg:pt-3"
     >
-      <div className="relative mx-auto flex max-w-[1400px] flex-col gap-2 sm:gap-2.5 lg:grid lg:grid-cols-[minmax(0,36%)_minmax(0,64%)] lg:items-stretch lg:gap-3">
-        {/* Text / content section */}
-        <div className="relative z-20 flex flex-none flex-col justify-center overflow-hidden rounded-[1.75rem] bg-[var(--dark-primary-green)] px-5 py-7 text-white shadow-[0_18px_50px_rgba(19,47,43,0.14)] sm:rounded-[2rem] sm:px-7 sm:py-8 lg:min-h-0 lg:px-9 lg:py-12 xl:px-12">
+      {/* Mobile: one merged card. Desktop: separate text + image panels. */}
+      <div className="relative mx-auto flex max-w-[1400px] flex-col overflow-hidden rounded-[1.75rem] bg-[var(--dark-primary-green)] shadow-[0_18px_50px_rgba(19,47,43,0.14)] sm:rounded-[2rem] lg:grid lg:h-[min(72vh,640px)] lg:min-h-[560px] lg:grid-cols-[minmax(0,36%)_minmax(0,64%)] lg:items-stretch lg:gap-3 lg:overflow-visible lg:rounded-none lg:bg-transparent lg:shadow-none">
+        <div className="relative z-20 flex flex-none flex-col justify-center px-5 py-7 text-white sm:px-7 sm:py-8 lg:h-full lg:min-h-0 lg:overflow-hidden lg:rounded-[2rem] lg:bg-[var(--dark-primary-green)] lg:px-9 lg:py-12 lg:shadow-[0_18px_50px_rgba(19,47,43,0.14)] xl:px-12">
           <div className="lg:hidden">
             <SlideCopy slide={HERO_SLIDE} compact />
           </div>
@@ -225,8 +225,7 @@ export default function HomeHero({ onReady }: HomeHeroProps) {
           </div>
         </div>
 
-        {/* Image section — aspect-matched so the full photo fits without crop */}
-        <div className="relative aspect-[1024/969] w-full overflow-hidden rounded-[1.75rem] bg-[#f4f1ec] shadow-[0_18px_50px_rgba(19,47,43,0.10)] sm:rounded-[2rem] lg:aspect-video">
+        <div className="relative h-[58svh] min-h-[360px] w-full overflow-hidden bg-[#f4f1ec] sm:min-h-[420px] lg:h-full lg:min-h-0 lg:rounded-[2rem] lg:shadow-[0_18px_50px_rgba(19,47,43,0.10)]">
           <div className="relative h-full w-full">
             <HeroSlidePhoto item={HERO_SLIDE} />
           </div>
