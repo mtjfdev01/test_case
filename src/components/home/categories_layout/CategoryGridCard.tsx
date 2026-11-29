@@ -1,148 +1,75 @@
-"use client";
-
-import { useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Autoplay } from "swiper/modules";
-import { Swiper, SwiperSlide } from "swiper/react";
-import type { Swiper as SwiperType } from "swiper";
 
 import type { CategoryLayoutItem } from "./categoriesLayoutData";
 import { CategoryIcon } from "./CategoryIcon";
-
-import "swiper/css";
 
 type Props = {
   item: CategoryLayoutItem;
 };
 
-function SlideDots({
-  count,
-  activeIndex,
-  onSelect,
-  className = "",
-}: {
-  count: number;
-  activeIndex: number;
-  onSelect: (index: number) => void;
-  className?: string;
-}) {
-  if (count <= 1) return null;
-
-  return (
-    <div
-      className={`flex shrink-0 items-center ${className}`}
-      role="tablist"
-      aria-label="Slide indicators"
-    >
-      {Array.from({ length: count }, (_, idx) => (
-        <button
-          key={idx}
-          type="button"
-          role="tab"
-          aria-selected={idx === activeIndex}
-          aria-label={`Slide ${idx + 1}`}
-          onClick={(e) => {
-            e.preventDefault();
-            e.stopPropagation();
-            onSelect(idx);
-          }}
-          className={[
-            "rounded-full transition-colors",
-            idx === activeIndex
-              ? "h-2 w-2 bg-[#c5a059]"
-              : "h-1.5 w-1.5 bg-[#d4c4a8]/70 hover:bg-[#c5a059]/50",
-          ].join(" ")}
-        />
-      ))}
-    </div>
-  );
-}
-
 export default function CategoryGridCard({ item }: Props) {
   const href = `/category/${item.slug}`;
-  const slideCount = item.images.length;
-  const swiperRef = useRef<SwiperType | null>(null);
-  const [activeIndex, setActiveIndex] = useState(0);
-
-  const goToSlide = (idx: number) => {
-    swiperRef.current?.slideToLoop(idx);
-    setActiveIndex(idx);
-  };
+  const imageSrc = item.images[0];
 
   return (
     <article className="flex h-full flex-col overflow-hidden rounded-2xl border border-[#e8dcc8] bg-white shadow-[0_6px_24px_rgba(19,47,43,0.07)]">
-      <Link href={href} className="flex min-h-0 flex-1 flex-col">
+      <Link
+        href={href}
+        className="group flex min-h-0 flex-1 flex-col transition-colors hover:bg-[#faf8f4]"
+      >
         <div className="relative aspect-[4/3] w-full shrink-0 overflow-hidden bg-[#f5f2eb]">
-          <Swiper
-            modules={[Autoplay]}
-            slidesPerView={1}
-            loop={slideCount > 1}
-            speed={700}
-            autoplay={
-              slideCount > 1
-                ? { delay: 5000, disableOnInteraction: false, pauseOnMouseEnter: true }
-                : false
-            }
-            onSwiper={(swiper) => {
-              swiperRef.current = swiper;
-            }}
-            onSlideChange={(swiper) => {
-              setActiveIndex(slideCount > 1 ? swiper.realIndex : swiper.activeIndex);
-            }}
-            className="h-full w-full"
-          >
-            {item.images.map((src, idx) => (
-              <SwiperSlide key={`${src}-${idx}`}>
-                <div className="relative h-full w-full">
-                  <Image
-                    src={src}
-                    alt={`${item.title} - custom packaging ${idx + 1}`}
-                    fill
-                    sizes="(max-width: 640px) 92vw, (max-width: 1024px) 50vw, 25vw"
-                    quality={75}
-                    loading="lazy"
-                    className="object-cover"
-                  />
-                </div>
-              </SwiperSlide>
-            ))}
-          </Swiper>
+          {imageSrc ? (
+            <Image
+              src={imageSrc}
+              alt={`${item.title} - custom packaging`}
+              fill
+              sizes="(max-width: 640px) 92vw, (max-width: 1024px) 50vw, 25vw"
+              quality={75}
+              loading="lazy"
+              className="object-cover"
+            />
+          ) : null}
         </div>
 
-        <div className="flex flex-1 flex-col px-3 pb-3 pt-3 sm:px-5 sm:pb-3 sm:pt-5 lg:pb-4">
-          {/* Mobile: icon + title row, then full-width 2-line description + dots */}
-          <div className="lg:hidden">
-            <div className="flex items-start gap-2.5">
-              <CategoryIcon type={item.icon} />
-              <h3 className="min-w-0 flex-1 font-[family-name:var(--font-playfair)] text-[14px] font-bold leading-tight text-[#1a2e28]">
-                {item.title}
-              </h3>
-            </div>
-            <p className="mt-2 line-clamp-2 w-full text-[11px] leading-[1.45] text-[#5a6562]">
-              {item.description}
-            </p>
-          </div>
-
-          {/* Desktop: icon + title + description */}
-          <div className="hidden items-start gap-3 lg:flex">
-            <CategoryIcon type={item.icon} />
-            <div className="min-w-0 flex-1">
-              <h3 className="font-[family-name:var(--font-playfair)] text-base font-bold leading-tight text-[#1a2e28]">
-                {item.title}
-              </h3>
-              <p className="mt-1.5 text-xs leading-[1.5] text-[#5a6562]">{item.description}</p>
-            </div>
-          </div>
+        <div className="flex items-center gap-2.5 px-3 py-3.5 sm:gap-3 sm:px-5 sm:py-4">
+          <CategoryIcon type={item.icon} />
+          <h3 className="min-w-0 flex-1 font-[family-name:var(--font-playfair)] text-[14px] font-bold leading-tight text-[#1a2e28] sm:text-base">
+            {item.title}
+          </h3>
+          <span className="relative shrink-0">
+            <span
+              className="pointer-events-none absolute bottom-[calc(100%+8px)] right-0 z-10 whitespace-nowrap rounded-md bg-[#132f2b] px-2.5 py-1 text-[11px] font-medium text-white opacity-0 shadow-md transition-all duration-200 translate-y-1 group-hover:translate-y-0 group-hover:opacity-100"
+              role="tooltip"
+            >
+              View More...
+              <span
+                className="absolute -bottom-1 right-3 h-2 w-2 rotate-45 bg-[#132f2b]"
+                aria-hidden
+              />
+            </span>
+            <span
+              className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#c5a059]/50 text-[#1a2e28] transition-all duration-300 group-hover:translate-x-0.5 group-hover:border-[#c5a059] group-hover:bg-[#c5a059] group-hover:text-white group-hover:shadow-[0_6px_16px_rgba(197,160,89,0.35)]"
+              aria-hidden
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5"
+              >
+                <path
+                  d="M5 12h14M13 6l6 6-6 6"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </span>
+          </span>
+          <span className="sr-only">View More...</span>
         </div>
       </Link>
-
-      <SlideDots
-        count={slideCount}
-        activeIndex={activeIndex}
-        onSelect={goToSlide}
-        className="justify-center gap-1.5 pb-4 pt-2 lg:pt-1"
-      />
     </article>
   );
 }

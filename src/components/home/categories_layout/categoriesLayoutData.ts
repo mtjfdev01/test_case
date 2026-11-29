@@ -21,7 +21,7 @@ export type CategoryLayoutItem = {
 type CategoryDisplayConfig = {
   title?: string;
   description: string;
-  /** 2–3 paths per card — files under `public/`, URLs like `/assets/images/...` */
+  /** Homepage grid uses the first image only */
   images: string[];
 };
 
@@ -122,10 +122,9 @@ function homeCardForSlug(slug: string) {
 }
 
 function resolveImages(paths: string[], fallbackImage?: string): string[] {
-  const list = paths.map((p) => p.trim()).filter(Boolean);
-  if (list.length >= 2) return list.slice(0, 4);
-  if (list.length === 1) return [list[0], list[0]];
-  if (fallbackImage) return [fallbackImage, fallbackImage];
+  const first = paths.map((p) => p.trim()).filter(Boolean)[0];
+  if (first) return [first];
+  if (fallbackImage) return [fallbackImage];
   return [];
 }
 
