@@ -59,11 +59,11 @@ function SlideCopy({
       <p
         className={`flex items-center justify-start font-semibold uppercase tracking-[0.2em] ${
           light ? "!text-[#8a6a2e]" : "!text-[#c5a059]"
-        } ${compact ? "gap-2.5 text-[9.5px] max-[360px]:tracking-[0.16em]" : "gap-3.5 text-[11px] xl:text-xs"}`}
+        } ${compact ? "gap-2.5 text-[13px] max-[360px]:text-[12px]" : "gap-3.5 text-[11px] xl:text-xs"}`}
       >
         <span
           className={`shrink-0 rounded-full bg-gradient-to-r from-[#c5a059] to-[#ead9b8]/80 ${
-            compact ? "h-[2px] w-7" : "h-[2px] w-10"
+            compact ? "h-[2px] w-8" : "h-[2px] w-10"
           }`}
           aria-hidden
         />
@@ -77,7 +77,7 @@ function SlideCopy({
           light ? "!text-[#0f241f]" : "!text-white"
         } ${
           compact
-            ? "mt-3 text-[1.95rem] leading-[1.08] tracking-[-0.01em] max-[360px]:text-[1.7rem] sm:text-[2.35rem]"
+            ? "mt-4 text-[2.85rem] leading-[1.08] tracking-[-0.015em] max-[360px]:text-[2.45rem] sm:text-[3.1rem]"
             : "mt-5 text-[2.55rem] leading-[1.06] tracking-[-0.015em] xl:text-[3rem]"
         }`}
       >
@@ -101,7 +101,7 @@ function SlideCopy({
           light ? "!text-[#1a2e28]/90" : "!text-white/95"
         } ${
           compact
-            ? "mt-3 max-w-[40ch] text-[13.5px] max-[360px]:text-[13px]"
+            ? "mt-4 max-w-[44ch] text-[17px] leading-[1.5] max-[360px]:text-[16px]"
             : "mt-5 text-[15px] xl:max-w-[46ch] xl:text-base xl:leading-[1.5]"
         }`}
       >
@@ -112,22 +112,26 @@ function SlideCopy({
         <p className="mt-3.5 max-w-[38ch] text-sm leading-relaxed !text-white/75 xl:text-[15px]">{slide.desc}</p>
       )}
 
-      <div className={`flex flex-nowrap items-center ${compact ? "mt-5 gap-2" : "mt-8 gap-3"}`}>
+      <div
+        className={`flex items-center ${
+          compact ? "mt-7 flex-wrap gap-2.5" : "mt-8 flex-nowrap gap-3"
+        }`}
+      >
         <Link
           href={slide.primary.href}
-          className={`inline-flex shrink-0 items-center rounded-full font-semibold shadow-[0_10px_28px_rgba(0,0,0,0.18)] transition-all active:scale-[0.98] ${
+          className={`inline-flex items-center whitespace-nowrap rounded-full font-semibold shadow-[0_10px_28px_rgba(0,0,0,0.18)] transition-all active:scale-[0.98] ${
             light
               ? "!bg-[#132f2b] !text-white hover:!bg-[#0f241f]"
               : "!bg-white !text-[#132f2b] hover:!bg-[#f7f3ea]"
           } ${
             compact
-              ? "gap-1.5 px-3.5 py-2.5 text-[12px] max-[360px]:px-3 max-[360px]:text-[11px]"
-              : "gap-2 px-7 py-3.5 text-sm sm:px-8"
+              ? "gap-1.5 px-5 py-3.5 text-[15px] max-[360px]:px-4 max-[360px]:text-[14px]"
+              : "shrink-0 gap-2 px-7 py-3.5 text-sm sm:px-8"
           }`}
         >
-          {slide.primary.label}
+          {compact ? "Explore Products" : slide.primary.label}
           <svg
-            className={`shrink-0 ${compact ? "h-3.5 w-3.5" : "h-4 w-4"} ${light ? "!text-white" : "!text-[#132f2b]"}`}
+            className={`h-4 w-4 shrink-0 ${light ? "!text-white" : "!text-[#132f2b]"}`}
             fill="none"
             viewBox="0 0 24 24"
             stroke="currentColor"
@@ -138,14 +142,14 @@ function SlideCopy({
         </Link>
         <Link
           href={slide.secondary.href}
-          className={`inline-flex shrink-0 items-center rounded-full border font-semibold transition-all active:scale-[0.98] ${
+          className={`inline-flex items-center whitespace-nowrap rounded-full border font-semibold transition-all active:scale-[0.98] ${
             light
               ? "border-[#132f2b]/35 !bg-white/75 !text-[#132f2b] backdrop-blur-sm hover:border-[#132f2b] hover:!bg-white"
               : "border-[#c5a059]/75 bg-[#c5a059]/10 !text-white hover:border-[#c5a059] hover:bg-[#c5a059]/20"
           } ${
             compact
-              ? "px-3.5 py-2.5 text-[12px] max-[360px]:px-3 max-[360px]:text-[11px]"
-              : "px-6 py-3.5 text-sm sm:px-7"
+              ? "px-5 py-3.5 text-[15px] max-[360px]:px-4 max-[360px]:text-[14px]"
+              : "shrink-0 px-6 py-3.5 text-sm sm:px-7"
           }`}
         >
           {slide.secondary.label}
@@ -169,19 +173,18 @@ export default function HomeHero({ onReady }: HomeHeroProps) {
       id="home-hero"
       className="relative w-full max-w-full overflow-x-clip bg-[var(--color-page-bg)] px-1.5 pb-3 pt-2 sm:px-2.5 sm:pb-4 sm:pt-3 lg:px-3 lg:pb-5 lg:pt-3"
     >
-      {/* Mobile: full image visible (object-fit contain), teal fill, text on top */}
-      <div className="relative mx-auto w-full max-w-[1400px] overflow-hidden rounded-[1.75rem] bg-[#bfe6ea] shadow-[0_18px_50px_rgba(19,47,43,0.14)] sm:rounded-[2rem] lg:hidden">
-        <div className="relative aspect-[9/16] w-full max-h-[calc(100svh-1.25rem)] sm:max-h-[calc(100svh-1.75rem)]">
-          <Image
-            src={HERO_SLIDE.mobileSrc}
-            alt={HERO_SLIDE.imageAlt}
-            fill
-            priority
-            quality={95}
-            sizes="100vw"
-            className="!h-full !w-full object-contain object-center"
-          />
-        </div>
+      {/* Mobile: image full-bleed width, natural height, text overlaid */}
+      <div className="relative mx-auto w-full max-w-[1400px] overflow-hidden rounded-[1.75rem] shadow-[0_18px_50px_rgba(19,47,43,0.14)] sm:rounded-[2rem] lg:hidden">
+        <Image
+          src={HERO_SLIDE.mobileSrc}
+          alt={HERO_SLIDE.imageAlt}
+          width={1080}
+          height={2141}
+          priority
+          quality={100}
+          sizes="100vw"
+          className="h-auto w-full"
+        />
         <div className="pointer-events-none absolute inset-x-0 top-0 z-10 px-5 pt-7 sm:px-7 sm:pt-9">
           <div className="pointer-events-auto">
             <SlideCopy slide={HERO_SLIDE} compact onImage />
