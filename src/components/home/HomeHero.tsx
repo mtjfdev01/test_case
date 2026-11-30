@@ -165,7 +165,9 @@ type HomeHeroProps = {
 
 export default function HomeHero({ onReady }: HomeHeroProps) {
   useEffect(() => {
-    onReady?.();
+    // Fallback if image callbacks are slow/cached oddly.
+    const id = window.setTimeout(() => onReady?.(), 80);
+    return () => window.clearTimeout(id);
   }, [onReady]);
 
   return (
@@ -181,9 +183,11 @@ export default function HomeHero({ onReady }: HomeHeroProps) {
           width={1080}
           height={2141}
           priority
+          fetchPriority="high"
           quality={100}
           sizes="100vw"
           className="h-auto w-full"
+          onLoadingComplete={() => onReady?.()}
         />
         <div className="pointer-events-none absolute inset-x-0 top-0 z-10 px-5 pt-7 sm:px-7 sm:pt-9">
           <div className="pointer-events-auto">
@@ -203,9 +207,11 @@ export default function HomeHero({ onReady }: HomeHeroProps) {
             alt={HERO_SLIDE.imageAlt}
             fill
             priority
+            fetchPriority="high"
             quality={95}
             sizes="70vw"
             className="object-cover object-center"
+            onLoadingComplete={() => onReady?.()}
           />
         </div>
       </div>

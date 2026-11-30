@@ -535,16 +535,17 @@
   }
 }
 
+/* Mobile / < lg: darker brand gold. Desktop keeps bright #FFD900. */
 .hero-text-flash {
   background-image: linear-gradient(
     105deg,
-    #ffd900 0%,
-    #ffd900 38%,
-    #fffbe6 46%,
+    #c5a059 0%,
+    #c5a059 38%,
+    #ead9b8 46%,
     #ffffff 50%,
-    #fffbe6 54%,
-    #ffd900 62%,
-    #ffd900 100%
+    #ead9b8 54%,
+    #c5a059 62%,
+    #c5a059 100%
   );
   background-size: 250% 100%;
   -webkit-background-clip: text;
@@ -557,14 +558,40 @@
 .hero-text-flash-accent {
   background-image: linear-gradient(
     90deg,
-    #ffd900 0%,
-    #ffd900 35%,
+    #c5a059 0%,
+    #c5a059 35%,
     #ffffff 50%,
-    #ffd900 65%,
-    #ffd900 100%
+    #c5a059 65%,
+    #c5a059 100%
   );
   background-size: 220% 100%;
   animation: hero-text-flashlight 2.6s linear infinite;
+}
+
+@media (min-width: 1024px) {
+  .hero-text-flash {
+    background-image: linear-gradient(
+      105deg,
+      #ffd900 0%,
+      #ffd900 38%,
+      #fffbe6 46%,
+      #ffffff 50%,
+      #fffbe6 54%,
+      #ffd900 62%,
+      #ffd900 100%
+    );
+  }
+
+  .hero-text-flash-accent {
+    background-image: linear-gradient(
+      90deg,
+      #ffd900 0%,
+      #ffd900 35%,
+      #ffffff 50%,
+      #ffd900 65%,
+      #ffd900 100%
+    );
+  }
 }
 
 @keyframes hero-orb {
@@ -829,12 +856,23 @@
 
   .hero-text-flash {
     background: none;
-    color: #ffd900 !important;
-    -webkit-text-fill-color: #ffd900;
+    color: #c5a059 !important;
+    -webkit-text-fill-color: #c5a059;
   }
 
   .hero-text-flash-accent {
-    background: #ffd900;
+    background: #c5a059;
+  }
+
+  @media (min-width: 1024px) {
+    .hero-text-flash {
+      color: #ffd900 !important;
+      -webkit-text-fill-color: #ffd900;
+    }
+
+    .hero-text-flash-accent {
+      background: #ffd900;
+    }
   }
 
   .nav-quote-cta {
