@@ -438,7 +438,7 @@ export default function InvoiceView() {
                             {item.category_image ? (
                               <Image
                                 src={item.category_image}
-                                alt={item.product_name || "Order item thumbnail"}
+                                alt={item.product_title || "Order item thumbnail"}
                                 fill
                                 className="object-cover"
                                 sizes="40px"

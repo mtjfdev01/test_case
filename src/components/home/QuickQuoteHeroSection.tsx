@@ -156,7 +156,7 @@ export default function QuickQuoteHeroSection({
             <>
               <Image
                 src={backgroundSrcMobile}
-                alt={title ? `${title} background` : "Custom packaging quote background"}
+                alt="Custom packaging quote background"
                 fill
                 className="object-cover md:hidden"
                 sizes="100vw"
@@ -164,7 +164,7 @@ export default function QuickQuoteHeroSection({
               />
               <Image
                 src={backgroundSrc}
-                alt={title ? `${title} background` : "Custom packaging quote background"}
+                alt="Custom packaging quote background"
                 fill
                 className="hidden object-cover md:block"
                 sizes="100vw"
@@ -174,7 +174,7 @@ export default function QuickQuoteHeroSection({
           ) : (
             <Image
               src={backgroundSrc}
-              alt={title ? `${title} background` : "Custom packaging quote background"}
+              alt="Custom packaging quote background"
               fill
               className="object-cover"
               sizes="100vw"

@@ -247,7 +247,7 @@ export default function CreativeDirection() {
             <div className="relative w-[160px] h-[226px] overflow-hidden rounded-2xl opacity-90 sm:w-[200px] sm:h-[283px] lg:w-[240px] lg:h-[340px]">
               <Image
                 src={ac.card.image}
-                alt={ac.card.title}
+                alt="Custom packaging sample"
                 fill
                 className="object-contain"
                 sizes="180px"
