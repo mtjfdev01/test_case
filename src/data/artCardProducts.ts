@@ -7,6 +7,7 @@ const ART_CARD_IMAGES = [
 ];
 
 const ART_CARD_QUANTITIES: ProductData["quantities"] = [
+  { qty: 100, pricePerPiece: 0.55, total: 55.0 },
   { qty: 250, pricePerPiece: 0.42, total: 105.0 },
   { qty: 500, pricePerPiece: 0.34, total: 170.0 },
   { qty: 1000, pricePerPiece: 0.28, total: 280.0 },
@@ -62,7 +63,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Board", value: "SBS / FBB 250–400 gsm typical" },
       { label: "Print", value: "CMYK + spot / white underprint" },
       { label: "Closure", value: "Friction tuck — optional dust flaps" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -78,7 +79,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Retail", value: "Preferred hand-feel for shelf-facing SKUs" },
       { label: "Print", value: "Continuous art across corners" },
       { label: "Pack-out", value: "Works with inserts and sleeves" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -94,7 +95,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Fill", value: "Suited to semi-auto and manual fill" },
       { label: "Print", value: "Hero face maximised for brand block" },
       { label: "Variants", value: "Seal labels or tear strips optional" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -110,7 +111,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Assembly", value: "Erect in seconds — stable footprint" },
       { label: "Load", value: "Suited to bottles, jars, and sets" },
       { label: "Print", value: "Full wrap + base panel branding" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -126,7 +127,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Throughput", value: "Tuned for volume pack-out" },
       { label: "Strength", value: "Corner keys sized to weight class" },
       { label: "Print", value: "Large panel billboards" },
-      { label: "Min. order", value: "500 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -142,7 +143,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Campaigns", value: "Interchangeable sleeve artwork" },
       { label: "Clearance", value: "Slide resistance & scuff control" },
       { label: "Print", value: "360° wrap graphics" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -158,7 +159,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "SKU", value: "Ideal for small, light contents" },
       { label: "Print", value: "All-over pattern friendly" },
       { label: "Retail", value: "Hang hole options" },
-      { label: "Min. order", value: "500 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -174,7 +175,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Register", value: "Window vs product silhouette aligned" },
       { label: "Retail", value: "Theft-deterrent visibility" },
       { label: "Print", value: "Window surround branding" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -190,7 +191,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Strength", value: "Weight-rated for SKU mass" },
       { label: "Print", value: "Front-facing brand block" },
       { label: "Variants", value: "Euro-slot or J-hook layouts" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -206,7 +207,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Reveal", value: "Step height tuned to product" },
       { label: "Print", value: "Interior flood optional" },
       { label: "Inserts", value: "Paper, EVA, or pulp platforms" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -224,7 +225,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Base", value: "Auto-lock or crash lock by weight" },
       { label: "Finish", value: "Soft-touch, foil, emboss" },
       { label: "Retail", value: "Window or full-wrap options" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -240,7 +241,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Finish", value: "Moisture-tolerant coatings where needed" },
       { label: "Print", value: "Small-type legibility tuned" },
       { label: "Inserts", value: "Paper partitions and platforms" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -256,7 +257,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Fit", value: "Partitions for pans and palettes" },
       { label: "Campaigns", value: "Interchangeable sleeves" },
       { label: "Print", value: "Vivid CMYK on coated board" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -272,7 +273,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Mirror", value: "Optional mirror well engineering" },
       { label: "Print", value: "Shade names and finish callouts" },
       { label: "Inserts", value: "Paper, EVA, or thermoformed" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -288,7 +289,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Vent", value: "Venting strategies for natural bars" },
       { label: "Print", value: "Kraft-look or bright coated SBS" },
       { label: "Retail", value: "Hang tab or window options" },
-      { label: "Min. order", value: "500 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -304,7 +305,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Clusters", value: "Multi-pack partitions" },
       { label: "Print", value: "Salon and retail variants" },
       { label: "Finish", value: "Wet-area tolerant varnish" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -320,7 +321,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Compliance", value: "Dilution & usage panels" },
       { label: "Finish", value: "Oil-resistant coatings" },
       { label: "Print", value: "Botanical storytelling" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -336,7 +337,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Reveal", value: "Ribbon pull or sleeve options" },
       { label: "Print", value: "Metallic ink and foil friendly" },
       { label: "Retail", value: "Hang tab optional" },
-      { label: "Min. order", value: "500 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -352,7 +353,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Insert", value: "Foam or paper retention" },
       { label: "Print", value: "Ingredient hierarchy" },
       { label: "Finish", value: "Soft-touch, spot UV" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -368,7 +369,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Seasonal", value: "Campaign sleeves" },
       { label: "Print", value: "Foil, emboss, spot UV" },
       { label: "Inserts", value: "Platforms for mixed sets" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -386,7 +387,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Colour", value: "Pantone + CMYK profiles" },
       { label: "Proofing", value: "Contract proofs available" },
       { label: "Coverage", value: "Solid fields and fine type" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -402,7 +403,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Register", value: "Fine type targeting" },
       { label: "Pairing", value: "Matte laminate + foil stack" },
       { label: "Art", value: "Vector foil masks" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -418,7 +419,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Effects", value: "Blind or print-registered" },
       { label: "Stock", value: "Tuned for board caliper" },
       { label: "Art", value: "Minimum line weights reviewed" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–22 business days" },
     ],
     details:
@@ -434,7 +435,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Feel", value: "Velvety hand without heavy plastic" },
       { label: "Print", value: "Pairs with foil and emboss" },
       { label: "Care", value: "Handling notes for fulfilment" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -450,7 +451,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Colour", value: "Maximum chroma and contrast" },
       { label: "Retail", value: "Eye-catching on shelf" },
       { label: "Pairing", value: "Spot matte for contrast optional" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -466,7 +467,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Register", value: "Tight to print masks" },
       { label: "Art", value: "Vector spot masks" },
       { label: "Pairing", value: "Works with CMYK photography" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -482,7 +483,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Corners", value: "Relief cuts to prevent tear" },
       { label: "Product", value: "Silhouette aligned to contents" },
       { label: "Print", value: "Window surround art" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -498,7 +499,7 @@ const ART_CARD_SPECS: ArtCardSpec[] = [
       { label: "Retention", value: "CAD-driven cavities" },
       { label: "Sustainability", value: "Pulp and paper-first paths" },
       { label: "Pairing", value: "Any tuck, sleeve, or telescope" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:

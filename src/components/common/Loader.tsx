@@ -32,7 +32,7 @@ export default function Loader({
         <span className={styles.ringInner} />
         <img
           src={LIGHT_SRC}
-          alt=""
+          alt="Loading animation indicator"
           className={styles.light}
           loading="lazy"
           decoding="async"

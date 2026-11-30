@@ -11,7 +11,7 @@ function SectionFlourish() {
     <div className="mb-4 flex justify-center" aria-hidden>
       <Image
         src={FLOURISH_SRC}
-        alt=""
+        alt="Decorative packaging flourish divider"
         width={280}
         height={48}
         loading="lazy"

@@ -62,9 +62,9 @@ const ABOUT_SEO: SeoCopy = {
 };
 
 const HOME_SEO: SeoCopy = {
-  title: "Custom Printed Boxes & Packaging for U.S. Brands | BrandsFace",
+  title: "Custom Printed Boxes & Packaging for US Brands | Brandsface",
   description:
-    "Get custom printed boxes and packaging for your U.S. business. Explore folding cartons, rigid gift boxes, corrugated mailers, and pouches. Request a quote.",
+    "Get custom printed boxes and packaging for your US business. Explore folding cartons, rigid boxes, corrugated boxes, kraft boxes, carry bags, and pouches.",
   keywords: [
     "best packaging company in USA",
     "packaging company USA",
@@ -84,9 +84,9 @@ const HOME_SEO: SeoCopy = {
 
 const CATEGORY_SEO: Record<string, SeoCopy> = {
   "christmas-packaging": {
-    title: "Custom Christmas Packaging | Gift Bags, Boxes & Wrap | Brandsface",
+    title: "Custom Christmas Packaging | Boxes, Bags & Wrap | Brandsface",
     description:
-      `${SERVING_USA}. Custom Christmas packaging including gift bags, wrapping paper, sweet and bakery boxes, chocolate cartons, tags, and seals for holiday retail and corporate gifting.`,
+      "Custom Christmas gift bags, wrapping paper, bakery and chocolate boxes with your logo. Colour-matched sets for retail and corporate gifting.",
     keywords: [
       "custom Christmas packaging",
       "Christmas gift boxes",
@@ -94,7 +94,7 @@ const CATEGORY_SEO: Record<string, SeoCopy> = {
       "custom packaging company USA",
     ],
   },
-  art_card_boxes: {
+  "art-card-boxes": {
     title: "Custom Folding Cartons | Printed Product Boxes | Brandsface",
     description:
       "Custom folding cartons with premium print and finishing on art card board. Custom printed product boxes and retail cartons from a custom box maker serving brands across the USA.",
@@ -109,7 +109,7 @@ const CATEGORY_SEO: Record<string, SeoCopy> = {
       "custom retail packaging boxes",
     ],
   },
-  rigid_boxes: {
+  "rigid-boxes": {
     title: "Custom Rigid Boxes | Luxury Rigid Box Manufacturer | Brandsface",
     description:
       "Custom rigid boxes for premium brands. Luxury rigid boxes, magnetic gift boxes, and custom rigid packaging for beauty and skincare products.",
@@ -122,7 +122,7 @@ const CATEGORY_SEO: Record<string, SeoCopy> = {
       "custom rigid gift box manufacturer",
     ],
   },
-  corrugated_boxes: {
+  "corrugated-boxes": {
     title: "Custom Corrugated Boxes | Shipping Mailers | Brandsface",
     description:
       "Custom corrugated boxes for shipping, mailers, and retail. A packaging box manufacturer serving brands across the USA with durable printed cartons.",
@@ -133,7 +133,7 @@ const CATEGORY_SEO: Record<string, SeoCopy> = {
       "custom box manufacturer USA",
     ],
   },
-  custom_pouches: {
+  "custom-pouches": {
     title: "Custom Pouches | Printed Flexible Packaging | Brandsface",
     description:
       `${SERVING_USA}. Custom pouches, zip packs, and printed flexible packaging for retail and growing brands.`,
@@ -144,7 +144,7 @@ const CATEGORY_SEO: Record<string, SeoCopy> = {
       "flexible packaging manufacturer",
     ],
   },
-  carry_bags: {
+  "carry-bags": {
     title: "Custom Carry Bags | Paper Shopping Bags | Brandsface",
     description:
       `${SERVING_USA}. Custom carry bags, paper shopping bags, kraft bags, and branded retail bags for checkout and gifting.`,
@@ -156,7 +156,7 @@ const CATEGORY_SEO: Record<string, SeoCopy> = {
       "branded retail bags",
     ],
   },
-  kraft_boxes: {
+  "kraft-boxes": {
     title: "Custom Kraft Boxes | Eco Packaging | Brandsface",
     description:
       "Custom kraft boxes and eco packaging from a custom box maker serving brands across the USA. Printed kraft cartons, mailers, and gift boxes.",
@@ -167,7 +167,7 @@ const CATEGORY_SEO: Record<string, SeoCopy> = {
       "custom packaging boxes manufacturer",
     ],
   },
-  labels_and_tags: {
+  "labels-and-tags": {
     title: "Custom Labels & Tags | Hang Tags & Seals | Brandsface",
     description:
       `${SERVING_USA}. Custom labels and tags, hang tags, product labels, and seals for retail packaging and branded unboxing.`,
@@ -236,10 +236,10 @@ function productShareFallback(productTitle: string, categorySlug?: string): stri
   if (categorySlug === "christmas-packaging") {
     return `${productTitle} — custom Christmas packaging from Brandsface, a custom packaging company serving brands across the USA.`;
   }
-  if (categorySlug === "rigid_boxes") {
+  if (categorySlug === "rigid-boxes") {
     return `${productTitle} — custom rigid box packaging from a rigid box manufacturer & maker serving premium brands across the USA.`;
   }
-  if (categorySlug === "art_card_boxes") {
+  if (categorySlug === "art-card-boxes") {
     return `${productTitle} — custom printed boxes from a custom box manufacturer for brands across the USA.`;
   }
   const category = HOME_CARDS.find((c) => c.category === categorySlug);
@@ -337,12 +337,15 @@ const THANK_YOU_SEO: SeoCopy = {
 };
 
 export function thankYouShareMetadata(): Metadata {
-  return toMetadata({
-    title: THANK_YOU_SEO.title,
-    description: THANK_YOU_SEO.description,
-    url: absoluteUrl("/thank-you"),
-    image: "/assets/images/home_hero/v3-desktop-folding.webp",
-  });
+  return {
+    ...toMetadata({
+      title: THANK_YOU_SEO.title,
+      description: THANK_YOU_SEO.description,
+      url: absoluteUrl("/thank-you"),
+      image: "/assets/images/home_hero/v3-desktop-folding.webp",
+    }),
+    robots: { index: false, follow: false },
+  };
 }
 
 export function quoteShareMetadata(): Metadata {
@@ -499,9 +502,11 @@ export function organizationAndLocalBusinessJsonLd() {
           },
         ],
         sameAs: [
-          "https://www.instagram.com/brands.face?igsh=OWRuZnpxdmt0YmJn",
-          "https://www.tiktok.com/@Brandsface?_r=1&_t=ZS-94Z4BX3eAku",
+          "https://www.facebook.com/brandsface",
+          "https://www.instagram.com/brands.face",
+          "https://www.tiktok.com/@Brandsface",
           "https://www.linkedin.com/company/brands-face/",
+          "https://www.youtube.com/@brandsface",
         ],
         priceRange: "$$",
       },
@@ -516,5 +521,52 @@ export function organizationAndLocalBusinessJsonLd() {
         },
       },
     ],
+  };
+}
+
+export function breadcrumbListJsonLd(items: { name: string; url: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      item: item.url,
+    })),
+  };
+}
+
+/** Product schema without Offer price or AggregateRating (only real data). */
+export function productJsonLd(product: {
+  name: string;
+  description: string;
+  url: string;
+  image?: string | string[];
+  categoryName?: string;
+  sku?: string;
+}) {
+  const images = product.image
+    ? (Array.isArray(product.image) ? product.image : [product.image]).map((src) => absoluteUrl(src))
+    : undefined;
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name: product.name,
+    description: product.description,
+    url: product.url,
+    sku: product.sku,
+    image: images,
+    brand: {
+      "@type": "Brand",
+      name: "Brandsface",
+    },
+    category: product.categoryName,
+    manufacturer: {
+      "@type": "Organization",
+      name: "Brandsface",
+      url: siteOrigin(),
+    },
   };
 }

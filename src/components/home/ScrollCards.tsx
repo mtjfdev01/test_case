@@ -109,7 +109,7 @@ function MobileCardSlider({ show }: { show: boolean }) {
                   aria-label={`${card.title} — view category`}
                 >
                   <div className="absolute inset-0" style={{ backgroundColor: card.color }} />
-                  <Image src={card.image} alt="" fill className="object-cover" sizes="300px" />
+                  <Image src={card.image} alt={card.title} fill className="object-cover" sizes="300px" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 p-4">
                     <p className="text-white text-sm font-semibold drop-shadow-lg">{card.title}</p>
@@ -410,7 +410,7 @@ const FLOWER = useMemo(() => {
           <div className="relative mx-auto mb-2 h-12 w-12 shrink-0 overflow-hidden rounded-full shadow-2xl sm:h-14 sm:w-14">
             <Image
               src="/assets/images/logos/logo_x.png"
-              alt=""
+              alt="Brandsface emblem"
               fill
               className="object-contain p-1.5 sm:p-2"
               sizes="56px"

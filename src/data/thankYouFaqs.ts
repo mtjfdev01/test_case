@@ -17,6 +17,6 @@ export const THANK_YOU_FAQS = [
   {
     question: "Is there a minimum order for custom packaging?",
     answer:
-      "Minimums vary by structure, material, and finish. Share your quantity on the quote form and we will confirm the best production path for your run size.",
+      "Yes. Our MOQ is 100 pcs for custom packaging. Share your quantity on the quote form and we will confirm structure, finishing, and the best production path for your run.",
   },
 ] as const;

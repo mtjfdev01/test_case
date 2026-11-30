@@ -22,7 +22,7 @@ const NEXT_STEPS = [
 ] as const;
 
 const EXPLORE = HOME_CARDS.filter((c) =>
-  ["art_card_boxes", "rigid_boxes", "christmas-packaging", "corrugated_boxes"].includes(c.category),
+  ["art-card-boxes", "rigid-boxes", "christmas-packaging", "corrugated-boxes"].includes(c.category),
 ).slice(0, 4);
 
 export default function ThankYouView() {

@@ -62,7 +62,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Flute", value: "B, C, E — matched to weight & stack" },
       { label: "Print", value: "Flexo 1–3 colour or litho laminate" },
       { label: "Closure", value: "Tape, staples, or glue" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "8–18 business days" },
     ],
     details:
@@ -77,8 +77,8 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Tooling", value: "Steel rule die — one-time cost amortised" },
       { label: "Lock", value: "Self-lock bases, tuck flaps, retail windows" },
       { label: "Print", value: "Flexo or litho label / laminate" },
-      { label: "MOQ", value: "Higher than RSC — we advise break-even" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "MOQ", value: "100 pcs" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–20 business days" },
     ],
     details:
@@ -94,7 +94,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Flute", value: "E-flute common for parcel stiffness" },
       { label: "Print", value: "Exterior / interior flexo or litho" },
       { label: "Unboxing", value: "Tear strip, reclose options" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "8–18 business days" },
     ],
     details:
@@ -110,7 +110,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Closure", value: "Tuck friction + optional friction lock" },
       { label: "Retail", value: "Shelf-ready with panel branding" },
       { label: "Flute", value: "B / E per product weight" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "8–18 business days" },
     ],
     details:
@@ -126,7 +126,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Strength", value: "High edge crush — heavy or dense goods" },
       { label: "Closure", value: "Tape pattern optimised for FOL" },
       { label: "Print", value: "Large panel billboards" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "8–18 business days" },
     ],
     details:
@@ -142,7 +142,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Contents", value: "Flat or shallow products" },
       { label: "Depth", value: "Multi-depth scores optional" },
       { label: "Print", value: "Large flat panels" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "8–18 business days" },
     ],
     details:
@@ -158,7 +158,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Use", value: "Retail display, inner tray, freezer formats" },
       { label: "Stack", value: "Compression tuned to load" },
       { label: "Print", value: "High-visibility sides" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "8–18 business days" },
     ],
     details:
@@ -174,7 +174,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Campaigns", value: "Swap sleeves seasonally" },
       { label: "Clearance", value: "Slide resistance & scuff control" },
       { label: "Print", value: "360° flexo or litho wrap" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "8–18 business days" },
     ],
     details:
@@ -190,7 +190,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Protection", value: "Anti-clatter and tip resistance" },
       { label: "Flute", value: "Matched to bottle height & weight" },
       { label: "Assembly", value: "Knock-down or pre-glued options" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–20 business days" },
     ],
     details:
@@ -206,7 +206,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Test", value: "ISTA procedures available" },
       { label: "Print", value: "Minimal to full brand wrap" },
       { label: "Flute", value: "Single or double wall by lane" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "8–18 business days" },
     ],
     details:
@@ -224,7 +224,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Print", value: "Interior + exterior storytelling" },
       { label: "Open", value: "Tear strip, frustration-free" },
       { label: "Returns", value: "Reclose options optional" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "8–18 business days" },
     ],
     details:
@@ -240,7 +240,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Variable", value: "Partitions for rotating contents" },
       { label: "Print", value: "Seasonal overprints or sleeves" },
       { label: "Durability", value: "Multi-touch mail journey" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–20 business days" },
     ],
     details:
@@ -256,7 +256,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Print", value: "High-impact flexo or litho laminate" },
       { label: "Retail", value: "Planogram dimensions" },
       { label: "Flute", value: "E/B for shelf presence" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–20 business days" },
     ],
     details:
@@ -272,7 +272,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Finish", value: "Kraft warmth or bright litho" },
       { label: "Inserts", value: "Partitions and platforms" },
       { label: "Seasonal", value: "Sleeve campaigns" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "8–18 business days" },
     ],
     details:
@@ -288,7 +288,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Print", value: "Vivid flexo or litho laminate" },
       { label: "Surface", value: "Scuff-resistant coatings" },
       { label: "Compliance", value: "Panel space for claims" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–20 business days" },
     ],
     details:
@@ -304,7 +304,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Print", value: "Routine storytelling inside" },
       { label: "Cold chain", value: "Discuss where relevant" },
       { label: "Flute", value: "Sized to bottle weight" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "8–18 business days" },
     ],
     details:
@@ -320,7 +320,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Print", value: "Litho upgrade for luxury art" },
       { label: "Test", value: "Drop scenarios for glass classes" },
       { label: "Unboxing", value: "Layered reveal options" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–20 business days" },
     ],
     details:
@@ -336,7 +336,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Space", value: "Minis, full size, collateral wells" },
       { label: "Print", value: "Hashtag & CTA panels optional" },
       { label: "Durability", value: "Multi-stop courier paths" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–20 business days" },
     ],
     details:
@@ -352,7 +352,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Vent", value: "Hot and cold chain considerations" },
       { label: "Grease", value: "Barrier boards for fried / oily" },
       { label: "Print", value: "FDA-adjacent copy zones" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–22 business days" },
     ],
     details:
@@ -368,7 +368,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "ESD", value: "Reviewed for sensitive SKUs" },
       { label: "Print", value: "Spec and compliance panels" },
       { label: "Test", value: "ISTA 3A / 6A as appropriate" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–20 business days" },
     ],
     details:
@@ -386,7 +386,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Colour", value: "Pantone + CMYK governance" },
       { label: "Coverage", value: "Full wrap and interior print" },
       { label: "Proofing", value: "Drawdowns and press proofs" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–22 business days" },
     ],
     details:
@@ -402,7 +402,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Print", value: "Flexo — single hit to full coverage" },
       { label: "Story", value: "Recyclable, widely accepted curbside" },
       { label: "Finish", value: "Matte hand-feel native to kraft" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "8–18 business days" },
     ],
     details:
@@ -418,7 +418,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Print", value: "High-chroma flexo and litho" },
       { label: "Look", value: "Clinical to playful — brand dependent" },
       { label: "Contrast", value: "Pairs with kraft interior for surprise" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "8–18 business days" },
     ],
     details:
@@ -434,7 +434,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Test", value: "Edge crush & burst data" },
       { label: "Use", value: "Dense goods, export, long stack" },
       { label: "Print", value: "Handling icons and hazmat zones" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–22 business days" },
     ],
     details:
@@ -450,7 +450,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "CAD", value: "Product-driven cavity design" },
       { label: "Assembly", value: "Knock-down vs pre-erect" },
       { label: "Sustainability", value: "Paper-first paths preferred" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–24 business days" },
     ],
     details:
@@ -466,7 +466,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Ops", value: "Tape-friendly void of critical art" },
       { label: "Campaign", value: "Rotating prints by SKU" },
       { label: "Sustainability", value: "Right-size to reduce filler" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "8–18 business days" },
     ],
     details:
@@ -480,9 +480,9 @@ const CORR_SPECS: CorrSpec[] = [
     features: [
       { label: "Process", value: "Pre-print sheet laminated to corrugated" },
       { label: "Quality", value: "Fine type and photography" },
-      { label: "MOQ", value: "Higher than flexo — break-even guidance" },
+      { label: "MOQ", value: "100 pcs" },
       { label: "Finish", value: "Matte / gloss film options" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–24 business days" },
     ],
     details:
@@ -498,7 +498,7 @@ const CORR_SPECS: CorrSpec[] = [
       { label: "Ink", value: "Water-based flexo programs" },
       { label: "Void", value: "Paper fill strategies" },
       { label: "Claims", value: "Messaging support without greenwashing" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "8–18 business days" },
     ],
     details:

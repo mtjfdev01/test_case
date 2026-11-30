@@ -16,11 +16,11 @@ const CATALOG_CATEGORIES = [
   {
     id: "art-card-box",
     title: "Folding Cartons",
-    slug: "art_card_boxes",
+    slug: "art-card-boxes",
     description:
       "Custom folding cartons on art card board for high-impact presentation where color depth, finish quality, and detail matter.",
     tags: ["Print Quality", "Visual Impact", "Retail Packaging"],
-    image: CATEGORY_IMAGE_MAP["art_card_boxes"],
+    image: CATEGORY_IMAGE_MAP["art-card-boxes"],
     industries: ["Cosmetics", "Apparel", "Gift Brands"],
     materialFinish: ["Art Card", "Matte / Gloss", "Embossing", "Debossing"],
     purposes: ["Branding", "Shelf Appeal", "Premium Presentation"],
@@ -28,11 +28,11 @@ const CATALOG_CATEGORIES = [
   {
     id: "rigid",
     title: "Rigid Boxes",
-    slug: "rigid_boxes",
+    slug: "rigid-boxes",
     description:
       "High-end luxury packaging combining refined structure, magnetic closures, and premium finishing to elevate brand perception.",
     tags: ["Luxury", "High Perceived Value", "Gifting"],
-    image: CATEGORY_IMAGE_MAP["rigid_boxes"],
+    image: CATEGORY_IMAGE_MAP["rigid-boxes"],
     industries: ["Cosmetics", "Apparel", "Gift Brands"],
     materialFinish: ["Art Card", "Gold Foil", "Embossing", "Debossing", "Matte / Gloss"],
     purposes: ["Branding", "Premium Presentation", "Shelf Appeal"],
@@ -40,11 +40,11 @@ const CATALOG_CATEGORIES = [
   {
     id: "corrugated",
     title: "Corrugated Boxes",
-    slug: "corrugated_boxes",
+    slug: "corrugated-boxes",
     description:
       "High-strength shipping and storage mailers designed for ecommerce logistics, transit protection, and scalable operations.",
     tags: ["Shipping", "Ecommerce", "Durable"],
-    image: CATEGORY_IMAGE_MAP["corrugated_boxes"],
+    image: CATEGORY_IMAGE_MAP["corrugated-boxes"],
     industries: ["Ecommerce", "Food"],
     materialFinish: ["Kraft", "Matte / Gloss"],
     purposes: ["Shipping", "Branding"],
@@ -52,11 +52,11 @@ const CATALOG_CATEGORIES = [
   {
     id: "pouches",
     title: "Custom Pouches",
-    slug: "custom_pouches",
+    slug: "custom-pouches",
     description:
       "Flexible pouch solutions for food, cosmetics, and lifestyle products with strong shelf visibility and barrier protection.",
     tags: ["Flexible", "Shelf Appeal", "Consumer Friendly"],
-    image: CATEGORY_IMAGE_MAP["custom_pouches"],
+    image: CATEGORY_IMAGE_MAP["custom-pouches"],
     industries: ["Food", "Cosmetics", "Ecommerce"],
     materialFinish: ["Matte / Gloss", "Gold Foil"],
     purposes: ["Shelf Appeal", "Branding"],
@@ -64,11 +64,11 @@ const CATALOG_CATEGORIES = [
   {
     id: "kraft-boxes",
     title: "Kraft Boxes",
-    slug: "kraft_boxes",
+    slug: "kraft-boxes",
     description:
       "Eco-friendly natural kraft packaging with organic textures and sustainable print finishes for modern responsible brands.",
     tags: ["Eco-Friendly", "Natural Texture", "Recycled"],
-    image: CATEGORY_IMAGE_MAP["kraft_boxes"],
+    image: CATEGORY_IMAGE_MAP["kraft-boxes"],
     industries: ["Ecommerce", "Food", "Gift Brands"],
     materialFinish: ["Kraft", "Matte / Gloss"],
     purposes: ["Shipping", "Branding", "Sustainability"],
@@ -76,11 +76,11 @@ const CATALOG_CATEGORIES = [
   {
     id: "carry-bags",
     title: "Carry Bags & Shopping Bags",
-    slug: "carry_bags",
+    slug: "carry-bags",
     description:
       "Custom branded paper shopping bags, luxury retail totes, and kraft carry bags with premium rope or ribbon handles.",
     tags: ["Retail", "Shopping Bags", "Branding"],
-    image: CATEGORY_IMAGE_MAP["carry_bags"],
+    image: CATEGORY_IMAGE_MAP["carry-bags"],
     industries: ["Apparel", "Gift Brands", "Retail"],
     materialFinish: ["Art Card", "Kraft", "Matte / Gloss"],
     purposes: ["Branding", "Shelf Appeal", "Premium Presentation"],
@@ -88,11 +88,11 @@ const CATALOG_CATEGORIES = [
   {
     id: "labels-and-tags",
     title: "Labels & Hang Tags",
-    slug: "labels_and_tags",
+    slug: "labels-and-tags",
     description:
       "Custom product labels, roll stickers, and foil-accented hang tags engineered for strong brand consistency across retail displays.",
     tags: ["Branding", "Retail", "Compliance"],
-    image: CATEGORY_IMAGE_MAP["labels_and_tags"],
+    image: CATEGORY_IMAGE_MAP["labels-and-tags"],
     industries: ["Food", "Cosmetics", "Ecommerce", "Apparel"],
     materialFinish: ["Matte / Gloss", "Gold Foil", "Embossing"],
     purposes: ["Branding", "Shipping", "Shelf Appeal"],

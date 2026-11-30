@@ -11,7 +11,7 @@ export { CATEGORY_PAGE_CONFIG };
  * ── Category & product teaser model (for `/category/[category]` → `/products/[slug]`) ──
  *
  * `CategoryPageConfig` keys / fields:
- * - `category` — URL segment; must match `HomeCard.category` (e.g. `rigid_boxes`).
+ * - `category` — URL segment; must match `HomeCard.category` (e.g. `rigid-boxes`).
  * - `cardImage` — Category thumbnail (nav cards, overlays, grids).
  * - `bannerImages` — Hero carousel backgrounds; cycles if fewer than slide count.
  * - `tabs` — Optional pill filters; each category defines its own labels/ids. Include `{ id: "all", label: "All" }` first when used.
@@ -78,7 +78,7 @@ export type CategoryPageConfig = {
 
 /** PDP gallery for rigid products: category teaser `cardImage` + `detailImages`. */
 export function getRigidCategoryProductImages(slug: string): string[] | undefined {
-  const cfg = CATEGORY_PAGE_CONFIG.find((c) => c.category === "rigid_boxes");
+  const cfg = CATEGORY_PAGE_CONFIG.find((c) => c.category === "rigid-boxes");
   const teaser = cfg?.products.find((p) => p.slug === slug);
   if (!teaser) return undefined;
   const extras = teaser.detailImages;
@@ -86,7 +86,7 @@ export function getRigidCategoryProductImages(slug: string): string[] | undefine
   return [teaser.cardImage];
 }
 
-const DEFAULT_QUANTITIES: ProductData["quantities"] = [{ qty: 50, pricePerPiece: 0, total: 0 }];
+const DEFAULT_QUANTITIES: ProductData["quantities"] = [{ qty: 100, pricePerPiece: 0, total: 0 }];
 const DEFAULT_DELIVERY_ESTIMATE = "Contact us for estimate";
 
 /**
@@ -202,10 +202,48 @@ export function getCategoryProductBackContext(
   };
 }
 
-/** Canonical slug as stored in `HOME_CARDS` (correct casing). */
+/**
+ * Legacy / alternate paths → canonical hyphen slug (single SEO URL pattern).
+ * Prefer next.config 301s for crawl; this keeps in-app lookups resilient.
+ */
+const CATEGORY_SLUG_ALIASES: Record<string, string> = {
+  art_card_boxes: "art-card-boxes",
+  art_card_box: "art-card-boxes",
+  art_card: "art-card-boxes",
+  "custom-folding-cartons": "art-card-boxes",
+  "folding-cartons": "art-card-boxes",
+  corrugated_boxes: "corrugated-boxes",
+  "custom-corrugated-mailer-boxes": "corrugated-boxes",
+  "custom-shipping-boxes": "corrugated-boxes",
+  custom_pouches: "custom-pouches",
+  "custom-stand-up-pouches": "custom-pouches",
+  "stand-up-pouches": "custom-pouches",
+  carry_bags: "carry-bags",
+  "custom-paper-bags": "carry-bags",
+  "custom-paper-bags-with-logo": "carry-bags",
+  kraft_boxes: "kraft-boxes",
+  "custom-kraft-boxes": "kraft-boxes",
+  labels_and_tags: "labels-and-tags",
+  labels_tags: "labels-and-tags",
+  "labels-tags": "labels-and-tags",
+  "custom-labels-and-tags": "labels-and-tags",
+  rigid_boxes: "rigid-boxes",
+  gift_boxes: "rigid-boxes",
+  "gift-boxes": "rigid-boxes",
+  "custom-rigid-boxes": "rigid-boxes",
+  christmas_packaging: "christmas-packaging",
+};
+
+/** Canonical hyphen slug as stored in `HOME_CARDS`. */
 export function resolveCategorySlug(categorySlug: string): string | undefined {
   const key = categorySlug.trim().toLowerCase();
-  return HOME_CARDS.find((c) => c.category.toLowerCase() === key)?.category;
+  const aliased = CATEGORY_SLUG_ALIASES[key] ?? key.replace(/_/g, "-");
+  const candidates = Array.from(new Set([key, aliased]));
+  for (const candidate of candidates) {
+    const match = HOME_CARDS.find((c) => c.category.toLowerCase() === candidate);
+    if (match) return match.category;
+  }
+  return undefined;
 }
 
 export function isValidCategorySlug(categorySlug: string): boolean {

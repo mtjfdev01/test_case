@@ -53,7 +53,7 @@ export const HOME_CARDS: HomeCard[] = [
   },
   {
     title: "Folding Cartons",
-    category: "art_card_boxes",
+    category: "art-card-boxes",
     image: "/assets/images/categories/art_card.jpeg",
     color: "#9b8ec4",
     heroTitle: "Custom Folding Cartons",
@@ -77,7 +77,7 @@ export const HOME_CARDS: HomeCard[] = [
   },
   {
     title: "Corrugated Boxes",
-    category: "corrugated_boxes",
+    category: "corrugated-boxes",
     image: "/assets/images/categories/coregerated_box.jpeg",
     color: "#8b6f47",
     heroTitle: "Custom Corrugated Boxes",
@@ -101,7 +101,7 @@ export const HOME_CARDS: HomeCard[] = [
   },
   {
     title: "Custom Pouches",
-    category: "custom_pouches",
+    category: "custom-pouches",
     image: "/assets/images/categories/pouch.jpeg",
     color: "#5a7a5a",
     heroTitle: "Custom Pouches",
@@ -125,7 +125,7 @@ export const HOME_CARDS: HomeCard[] = [
   },
   {
     title: "Carry Bags",
-    category: "carry_bags",
+    category: "carry-bags",
     image: "/assets/images/categories/categories_layout/shopping_bags/shopping_bags (1).png",
     color: "#a0522d",
     heroTitle: "Custom Carry Bags",
@@ -149,7 +149,7 @@ export const HOME_CARDS: HomeCard[] = [
   },
   {
     title: "Kraft Boxes",
-    category: "kraft_boxes",
+    category: "kraft-boxes",
     image: "/assets/images/categories/craft_box.jpeg",
     color: "#d4a0a0",
     heroTitle: "Custom Kraft Boxes",
@@ -173,7 +173,7 @@ export const HOME_CARDS: HomeCard[] = [
   },
   {
     title: "Labels & Tags",
-    category: "labels_and_tags",
+    category: "labels-and-tags",
     image: "/assets/images/categories/tags.jpeg",
     color: "#c87941",
     heroTitle: "Custom Labels & Tags",
@@ -197,7 +197,7 @@ export const HOME_CARDS: HomeCard[] = [
   },
   {
     title: "Rigid Boxes",
-    category: "rigid_boxes",
+    category: "rigid-boxes",
     image: "/assets/images/categories/rigid_box.jpeg",
     color: "#c4a265",
     heroTitle: "Custom Rigid Boxes",

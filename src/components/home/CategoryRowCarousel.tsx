@@ -144,7 +144,7 @@ export default function CategoryRowCarousel({ items, className }: Props) {
                   <div className="relative aspect-[4/3] w-full">
                     <Image
                       src={item.imageSrc}
-                      alt=""
+                      alt={item.title}
                       fill
                       sizes="(max-width: 640px) 72vw, (max-width: 1024px) 320px, 340px"
                       className="object-cover"

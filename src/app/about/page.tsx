@@ -57,10 +57,10 @@ const CRAFTS = [
 ];
 
 const LINES = [
-  { label: "Rigid boxes", href: "/category/rigid_boxes" },
-  { label: "Corrugated boxes", href: "/category/corrugated_boxes" },
-  { label: "Custom pouches", href: "/category/custom_pouches" },
-  { label: "Carry bags", href: "/category/carry_bags" },
+  { label: "Rigid boxes", href: "/category/rigid-boxes" },
+  { label: "Corrugated boxes", href: "/category/corrugated-boxes" },
+  { label: "Custom pouches", href: "/category/custom-pouches" },
+  { label: "Carry bags", href: "/category/carry-bags" },
 ];
 
 const VALUES = [
@@ -275,15 +275,15 @@ export default function AboutPage() {
 
           <p className="mt-6 text-sm text-[var(--dark-primary-green)]/70">
             Also available:{" "}
-            <Link href="/category/art_card_boxes" className="font-semibold text-[var(--dark-primary-green)] underline-offset-2 hover:underline">
+            <Link href="/category/art-card-boxes" className="font-semibold text-[var(--dark-primary-green)] underline-offset-2 hover:underline">
               folding cartons
             </Link>
             ,{" "}
-            <Link href="/category/kraft_boxes" className="font-semibold text-[var(--dark-primary-green)] underline-offset-2 hover:underline">
+            <Link href="/category/kraft-boxes" className="font-semibold text-[var(--dark-primary-green)] underline-offset-2 hover:underline">
               kraft boxes
             </Link>
             ,{" "}
-            <Link href="/category/labels_and_tags" className="font-semibold text-[var(--dark-primary-green)] underline-offset-2 hover:underline">
+            <Link href="/category/labels-and-tags" className="font-semibold text-[var(--dark-primary-green)] underline-offset-2 hover:underline">
               labels &amp; tags
             </Link>
             , and{" "}

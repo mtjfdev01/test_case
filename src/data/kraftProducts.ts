@@ -7,6 +7,7 @@ const KRAFT_IMAGES = [
 ];
 
 const KRAFT_QUANTITIES: ProductData["quantities"] = [
+  { qty: 100, pricePerPiece: 0.48, total: 48.0 },
   { qty: 250, pricePerPiece: 0.36, total: 90.0 },
   { qty: 500, pricePerPiece: 0.28, total: 140.0 },
   { qty: 1000, pricePerPiece: 0.22, total: 220.0 },
@@ -62,7 +63,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Closure", value: "Friction tuck — dust flaps optional" },
       { label: "Print", value: "Flexo 1–3 colour, black ink hero" },
       { label: "Finish", value: "Raw kraft or light aqueous coat" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -78,7 +79,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Retail", value: "Facing panel hierarchy" },
       { label: "Print", value: "Continuous art across corners" },
       { label: "Feel", value: "Natural fibre texture visible" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -94,7 +95,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Fill", value: "Semi-auto and manual lines" },
       { label: "Print", value: "Large brand block on kraft" },
       { label: "Stock", value: "250–400 gsm typical" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -110,7 +111,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Assembly", value: "Erect in seconds" },
       { label: "Print", value: "Interior contrast optional" },
       { label: "Load", value: "Sized to bottle weight" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -126,7 +127,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Throughput", value: "Volume pack-out" },
       { label: "Strength", value: "Corner keys to weight class" },
       { label: "Print", value: "Large panel billboards" },
-      { label: "Min. order", value: "500 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -142,7 +143,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Campaigns", value: "Swap sleeves seasonally" },
       { label: "Clearance", value: "Slide tuned to kraft friction" },
       { label: "Print", value: "Full-wrap flexo or litho label" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -158,7 +159,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Pull", value: "Ribbon, thumb notch, or tab" },
       { label: "Print", value: "Exterior / interior storytelling" },
       { label: "Interior", value: "Kraft or contrast inserts" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -174,7 +175,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Adhesion", value: "Primers tested for kraft" },
       { label: "Retail", value: "Facing visibility" },
       { label: "Print", value: "Window surround branding" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -190,7 +191,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "SKU", value: "Light contents" },
       { label: "Print", value: "All-over pattern friendly" },
       { label: "Retail", value: "Hang hole options" },
-      { label: "Min. order", value: "500 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -206,7 +207,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Reveal", value: "Step height tuned to product" },
       { label: "Print", value: "Interior flood optional" },
       { label: "Inserts", value: "Kraft or natural pulp platforms" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -224,7 +225,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Vent", value: "Natural bar strategies" },
       { label: "Print", value: "Ingredient and scent story" },
       { label: "Retail", value: "Hang tab or window" },
-      { label: "Min. order", value: "500 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -240,7 +241,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Insert", value: "Kraft, pulp, or light foam" },
       { label: "Print", value: "Small-type legibility on kraft" },
       { label: "Finish", value: "Light coat for handling" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -256,7 +257,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Partitions", value: "Pans and minis" },
       { label: "Retail", value: "Shelf-ready faces" },
       { label: "Upgrade", value: "Litho label for hero art" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -272,7 +273,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Mirror", value: "Optional mirror well" },
       { label: "Print", value: "Shade names and finish callouts" },
       { label: "Inserts", value: "Paper or moulded" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -288,7 +289,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Finish", value: "Foil, deboss, soft-touch hybrid" },
       { label: "Insert", value: "Kraft, pulp, or foam" },
       { label: "Retail", value: "Gift corridor presence" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -304,7 +305,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Compliance", value: "Dilution & usage panels" },
       { label: "Coating", value: "Oil-tolerant where needed" },
       { label: "Print", value: "Botanical storytelling" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -320,7 +321,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Protection", value: "Corner buffers" },
       { label: "Print", value: "Safety and scent notes" },
       { label: "Gift", value: "Ribbon-ready lids optional" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -336,7 +337,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Seasonal", value: "Sleeve campaigns" },
       { label: "Print", value: "Foil, emboss, spot contrast" },
       { label: "Inserts", value: "Natural pulp platforms" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -352,7 +353,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Grease", value: "Barrier boards for fried / oily" },
       { label: "Print", value: "Ingredient and nutrition zones" },
       { label: "Vent", value: "Hot product where relevant" },
-      { label: "Min. order", value: "500 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–20 business days" },
     ],
     details:
@@ -368,7 +369,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Scuff", value: "Light aqueous or varnish" },
       { label: "Print", value: "High-contrast ink on kraft" },
       { label: "Stack", value: "Compression for shelf weight" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -386,7 +387,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Colour", value: "Pantone + ink density on brown" },
       { label: "Coverage", value: "Solid fields and fine type" },
       { label: "Proofing", value: "Drawdowns on live stock" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -402,7 +403,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Adhesion", value: "Tested on kraft caliper" },
       { label: "Art", value: "Vector foil masks" },
       { label: "Pairing", value: "Works with deboss" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -418,7 +419,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Stock", value: "Caliper limits reviewed" },
       { label: "Effects", value: "Blind or foil-registered" },
       { label: "Art", value: "Minimum line weights" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–22 business days" },
     ],
     details:
@@ -434,7 +435,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Feel", value: "Velvety with fibre ghost" },
       { label: "Print", value: "Pairs with foil and emboss" },
       { label: "Care", value: "Handling notes for fulfilment" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -450,7 +451,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Contrast", value: "Matte kraft + gloss logo" },
       { label: "Retail", value: "Shelf pop" },
       { label: "Print", value: "Registered to art" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -466,7 +467,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "CAD", value: "Product-driven cavities" },
       { label: "Sustainability", value: "Paper-first paths" },
       { label: "Pairing", value: "Any tuck, sleeve, telescope" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -482,7 +483,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Colour", value: "Shade variance expectations set" },
       { label: "Print", value: "Ink systems compatible" },
       { label: "Claims", value: "Messaging support" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -498,7 +499,7 @@ const KRAFT_SPECS: KraftSpec[] = [
       { label: "Materials", value: "FSC kraft options" },
       { label: "Void", value: "Paper fill strategies" },
       { label: "Design", value: "Right-size to reduce waste" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:

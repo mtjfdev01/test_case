@@ -61,7 +61,7 @@ const CHRISTMAS_SPECS: ChristmasSpec[] = [
       { label: "Board", value: "Art card / kraft / rigid wrap options" },
       { label: "Print", value: "CMYK + gold/silver foil, spot UV" },
       { label: "Season", value: "Christmas and winter campaigns" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -77,7 +77,7 @@ const CHRISTMAS_SPECS: ChristmasSpec[] = [
       { label: "Handles", value: "Twisted, ribbon, or die-cut" },
       { label: "Print", value: "Full colour Christmas artwork" },
       { label: "Load", value: "Retail gift and hamper weights" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -93,7 +93,7 @@ const CHRISTMAS_SPECS: ChristmasSpec[] = [
       { label: "Stock", value: "Coated, kraft, or tissue overlay" },
       { label: "Print", value: "Repeat pattern or campaign artwork" },
       { label: "Finish", value: "Matte, gloss, or metallic ink" },
-      { label: "Min. order", value: "250 sheets / 50 rolls" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–16 business days" },
     ],
     details:
@@ -109,7 +109,7 @@ const CHRISTMAS_SPECS: ChristmasSpec[] = [
       { label: "Structure", value: "Tuck, window, or two-piece carton" },
       { label: "Food", value: "Food-adjacent inks and coatings on request" },
       { label: "Print", value: "Festive full colour + optional window" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -125,7 +125,7 @@ const CHRISTMAS_SPECS: ChristmasSpec[] = [
       { label: "Structure", value: "Tuck, sleeve, or lock-bottom" },
       { label: "Print", value: "CMYK + foil / spot UV for Christmas" },
       { label: "Use", value: "Holiday SKUs and gift cartons" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -141,7 +141,7 @@ const CHRISTMAS_SPECS: ChristmasSpec[] = [
       { label: "Structure", value: "Window bakery carton / auto-bottom" },
       { label: "Food", value: "Grease-tolerant coatings available" },
       { label: "Print", value: "Christmas bakery branding" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -157,7 +157,7 @@ const CHRISTMAS_SPECS: ChristmasSpec[] = [
       { label: "Inserts", value: "Paper, pulp, or plastic trays" },
       { label: "Structure", value: "Folding carton or rigid lid" },
       { label: "Print", value: "Luxury Christmas chocolate branding" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–20 business days" },
     ],
     details:
@@ -173,7 +173,7 @@ const CHRISTMAS_SPECS: ChristmasSpec[] = [
       { label: "Stock", value: "Art card or kraft tag board" },
       { label: "Finish", value: "Foil, emboss, or spot UV" },
       { label: "Fixing", value: "Drill, string, or self-adhesive" },
-      { label: "Min. order", value: "500 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "7–14 business days" },
     ],
     details:
@@ -189,7 +189,7 @@ const CHRISTMAS_SPECS: ChristmasSpec[] = [
       { label: "Adhesive", value: "Permanent or peelable holiday seals" },
       { label: "Print", value: "Full colour Christmas motifs" },
       { label: "Use", value: "Boxes, bags, wrap, cards" },
-      { label: "Min. order", value: "500 labels" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "7–14 business days" },
     ],
     details:

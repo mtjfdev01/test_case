@@ -62,7 +62,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Handles", value: "Twisted, flat, die-cut — configurable" },
       { label: "Print", value: "Offset / flexo by run size" },
       { label: "Use", value: "Boutique, retail, gifting" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–20 business days" },
     ],
     details:
@@ -78,7 +78,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Finish", value: "Raw or light aqueous coating" },
       { label: "Print", value: "Flexo 1–3 colour or litho label" },
       { label: "Story", value: "Recyclable, widely accepted" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–20 business days" },
     ],
     details:
@@ -94,7 +94,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Finish", value: "Soft-touch, matte, gloss, foil" },
       { label: "Handles", value: "Ribbon, rope, or premium cord" },
       { label: "Details", value: "Emboss, spot UV, magnetic fold" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–24 business days" },
     ],
     details:
@@ -110,7 +110,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Hardware", value: "Eyelets — reinforcement patches" },
       { label: "Load", value: "Pull-tested per size" },
       { label: "Print", value: "Full surface branding" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -126,7 +126,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Anchor", value: "Reinforced fold or rivet" },
       { label: "Finish", value: "Knots or concealed anchor" },
       { label: "Print", value: "Foil-friendly on board" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -142,7 +142,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Economy", value: "Lower hardware cost" },
       { label: "Print", value: "Large face billboards" },
       { label: "Use", value: "Light to medium retail loads" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -158,7 +158,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Interior", value: "Reinforced anchor points" },
       { label: "Retail", value: "High-street standard" },
       { label: "Print", value: "Flexo 1–4 colour" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -174,7 +174,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Look", value: "Architectural minimal" },
       { label: "Print", value: "Continuous art across gusset" },
       { label: "Load", value: "Medium basket — tested" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -190,7 +190,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Durability", value: "Scuff and moisture improved" },
       { label: "Print", value: "Full photographic coverage" },
       { label: "Retail", value: "High-touch counters" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -206,7 +206,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Storage", value: "Ships flat" },
       { label: "Retail", value: "Quick erect at counter" },
       { label: "Print", value: "Panel art across folds" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–24 business days" },
     ],
     details:
@@ -224,7 +224,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Print", value: "Logo systems and campaigns" },
       { label: "Sizes", value: "S–L — planogram friendly" },
       { label: "Retail", value: "Counter and checkout" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -236,11 +236,11 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
     description:
       "Small runs, elevated finishes, and editorial art — intimate retail and flagship tone.",
     features: [
-      { label: "MOQ", value: "Flexible tiers" },
+      { label: "MOQ", value: "100 pcs" },
       { label: "Finish", value: "Soft-touch, foil, emboss" },
       { label: "Handles", value: "Ribbon, rope, custom" },
       { label: "Story", value: "Limited-edition friendly" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -256,7 +256,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Size", value: "Compact for small baskets" },
       { label: "Print", value: "Campaign and shade stories" },
       { label: "Handles", value: "Ribbon, rope" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–20 business days" },
     ],
     details:
@@ -272,7 +272,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Stock", value: "Kraft or coated SBS" },
       { label: "Print", value: "Ingredient and regimen story" },
       { label: "Load", value: "Sized for glass bottles" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–20 business days" },
     ],
     details:
@@ -288,7 +288,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Finish", value: "Foil, emboss, soft-touch" },
       { label: "Handles", value: "Ribbon, rope" },
       { label: "Retail", value: "Department store tone" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–24 business days" },
     ],
     details:
@@ -304,7 +304,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Handles", value: "Ribbon, rope, tag" },
       { label: "Finish", value: "Foil, spot UV" },
       { label: "Sizes", value: "Gift sets to large format" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -320,7 +320,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Handles", value: "Rope, twisted — high pull" },
       { label: "Print", value: "Fashion imagery" },
       { label: "Retail", value: "Flagship and outlet" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–20 business days" },
     ],
     details:
@@ -336,7 +336,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Finish", value: "Foil, emboss, soft-touch" },
       { label: "Handles", value: "Ribbon, cord" },
       { label: "Interior", value: "Tissue, optional pad" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -351,8 +351,8 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Speed", value: "Expedited lanes" },
       { label: "Print", value: "Bold spot colour" },
       { label: "Formats", value: "Die-cut, twisted handle" },
-      { label: "MOQ", value: "Flexible" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "MOQ", value: "100 pcs" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "8–16 business days" },
     ],
     details:
@@ -366,9 +366,9 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
     features: [
       { label: "Economy", value: "Value structures" },
       { label: "Print", value: "1–2 colour flexo" },
-      { label: "Volume", value: "High MOQ friendly" },
+      { label: "Volume", value: "100 pcs" },
       { label: "Use", value: "Retail promo, launch" },
-      { label: "Min. order", value: "500 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "8–16 business days" },
     ],
     details:
@@ -386,7 +386,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Colour", value: "Pantone + CMYK" },
       { label: "Proofing", value: "Contract proofs" },
       { label: "Coverage", value: "All panels + gusset" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -402,7 +402,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Register", value: "Fine type on board" },
       { label: "Pairing", value: "Soft-touch laminate" },
       { label: "Art", value: "Vector foil masks" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–24 business days" },
     ],
     details:
@@ -418,7 +418,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Effects", value: "Blind, registered, foil + emboss" },
       { label: "Stock", value: "Caliper limits reviewed" },
       { label: "Art", value: "Minimum line weights" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "16–26 business days" },
     ],
     details:
@@ -434,7 +434,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Feel", value: "Velvety hand" },
       { label: "Retail", value: "Reduced glare" },
       { label: "Print", value: "Pairs with foil" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–20 business days" },
     ],
     details:
@@ -450,7 +450,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Colour", value: "Maximum chroma" },
       { label: "Retail", value: "High visibility" },
       { label: "Print", value: "Photography friendly" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–20 business days" },
     ],
     details:
@@ -466,7 +466,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Ink", value: "Vegetable / low-VOC" },
       { label: "Handles", value: "Paper, cotton, jute" },
       { label: "Claims", value: "Messaging support" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–20 business days" },
     ],
     details:
@@ -482,7 +482,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Colour", value: "Natural shade variance" },
       { label: "Print", value: "Ink density adjusted" },
       { label: "End-of-life", value: "Recyclability guidance" },
-      { label: "Min. order", value: "250 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–20 business days" },
     ],
     details:
@@ -498,7 +498,7 @@ const CARRY_BAG_SPECS: CarryBagSpec[] = [
       { label: "Finish", value: "Soft-touch, foil, emboss" },
       { label: "Interior", value: "Printed interior optional" },
       { label: "Handles", value: "Ribbon, rope, custom" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "16–28 business days" },
     ],
     details:

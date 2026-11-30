@@ -167,13 +167,13 @@ export const DEFAULT_PRODUCT_DETAIL_BLOCKS: ProductDetailBlock[] = [
 ];
 
 const CATEGORY_RANGE_LABEL: Record<string, string> = {
-  art_card_boxes: "folding cartons",
-  rigid_boxes: "rigid set-up boxes",
-  corrugated_boxes: "corrugated shippers and retail packs",
-  custom_pouches: "flexible pouches and barrier films",
-  carry_bags: "paper retail and event bags",
-  kraft_boxes: "kraft and unbleached fibre packs",
-  labels_and_tags: "labels, tags, and adhesive graphics",
+  "art-card-boxes": "folding cartons",
+  "rigid-boxes": "rigid set-up boxes",
+  "corrugated-boxes": "corrugated shippers and retail packs",
+  "custom-pouches": "flexible pouches and barrier films",
+  "carry-bags": "paper retail and event bags",
+  "kraft-boxes": "kraft and unbleached fibre packs",
+  "labels-and-tags": "labels, tags, and adhesive graphics",
   "christmas-packaging": "Christmas gift packaging and holiday wrap",
 };
 
@@ -185,7 +185,7 @@ type CategorySnippet = {
 };
 
 const CATEGORY_SNIPPETS: Record<string, CategorySnippet> = {
-  art_card_boxes: {
+  "art-card-boxes": {
     fitOut:
       "Cartons erect quickly from flat, suit high-graphic retail, and pair well with windows, hang tabs, and speciality folds when the SKU demands shelf theatre.",
     structureBullets: (title) => [
@@ -201,7 +201,7 @@ const CATEGORY_SNIPPETS: Record<string, CategorySnippet> = {
     fulfilment:
       "Flat-packed cartons reduce inbound freight; if you need pre-erected packs or retail-ready displays, we fold that into labour and carton marking up front.",
   },
-  rigid_boxes: {
+  "rigid-boxes": {
     fitOut:
       "Rigid boards wrapped in print or cloth deliver a premium unboxing feel — ideal when the pack is part of the product story, not just protection.",
     structureBullets: (title) => [
@@ -217,7 +217,7 @@ const CATEGORY_SNIPPETS: Record<string, CategorySnippet> = {
     fulfilment:
       "Rigid usually ships assembled or semi-kitted; we confirm palletisation, inner cartons, and VAC requirements for import markets.",
   },
-  corrugated_boxes: {
+  "corrugated-boxes": {
     fitOut:
       "Corrugated balances crush strength, print impact, and DIM weight — from e-commerce mailers to heavy-duty industrial shippers.",
     structureBullets: (title) => [
@@ -233,7 +233,7 @@ const CATEGORY_SNIPPETS: Record<string, CategorySnippet> = {
     fulfilment:
       "We label for 3PL, FBA-style, or regional courier constraints and can ship flat where your warehouse prefers to erect.",
   },
-  custom_pouches: {
+  "custom-pouches": {
     fitOut:
       "Pouches are chosen for shelf presence, reclosability, and barrier performance across food, wellness, and household formulations.",
     structureBullets: (title) => [
@@ -249,7 +249,7 @@ const CATEGORY_SNIPPETS: Record<string, CategorySnippet> = {
     fulfilment:
       "Rolls or premade pouches ship according to your filling partner; we document seal temp windows and QA checks.",
   },
-  carry_bags: {
+  "carry-bags": {
     fitOut:
       "Bags carry brand at checkout and events — handle type, paper weight, and print register define perceived quality and load rating.",
     structureBullets: (title) => [
@@ -265,7 +265,7 @@ const CATEGORY_SNIPPETS: Record<string, CategorySnippet> = {
     fulfilment:
       "Bags ship flat or folded in outers; we mark cartons for retail backrooms or event logistics as needed.",
   },
-  kraft_boxes: {
+  "kraft-boxes": {
     fitOut:
       "Kraft reads authentic and sustainable — strong for e-commerce, artisan food, and brands that want texture-forward unboxing.",
     structureBullets: (title) => [
@@ -281,7 +281,7 @@ const CATEGORY_SNIPPETS: Record<string, CategorySnippet> = {
     fulfilment:
       "Most kraft formats ship flat; we coordinate with your tape, label, and stamp workflow if you fulfil in-house.",
   },
-  labels_and_tags: {
+  "labels-and-tags": {
     fitOut:
       "Labels and tags are the interface between your brand and the product surface — adhesive, face stock, and finish must survive the full lifecycle.",
     structureBullets: (title) => [

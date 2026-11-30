@@ -18,7 +18,7 @@ export const HOME_FAQS: HomeFaqItem[] = [
   {
     question: "What is the minimum order quantity for custom boxes?",
     answer:
-      "MOQ depends on the format. Custom folding cartons and corrugated mailers usually start lower than rigid boxes or specialty pouches. We can often run samples or a pilot quantity for a USA launch — tell us your first-run volume when you request a quote.",
+      "Our minimum order quantity (MOQ) is 100 pcs for custom boxes and packaging. Share your first-run volume when you request a quote and we will confirm structure, finishing, and production timing for your USA launch.",
   },
   {
     question: "How long does custom packaging take?",

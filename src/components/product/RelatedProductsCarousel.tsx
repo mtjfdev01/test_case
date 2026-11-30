@@ -129,7 +129,7 @@ export default function RelatedProductsCarousel({ items, preserveFromTab }: Prop
                   <div className="relative aspect-square w-full shrink-0 overflow-hidden">
                     <Image
                       src={item.imageSrc}
-                      alt=""
+                      alt={item.title}
                       fill
                       className="object-cover transition-transform duration-500 ease-out motion-reduce:transition-none"
                       sizes="(max-width: 640px) 68vw, 248px"

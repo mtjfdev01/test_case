@@ -3,12 +3,15 @@ import ProductDetailPage from "@/components/product/ProductDetailPage";
 import type { ProductData } from "@/components/product/ProductInfo";
 import {
   getCategoryProductBackContext,
+  getCategorySlugForProduct,
   getMergedFaqsForProductDetail,
   getProductDetailBlocks,
   getProductFromCategoryConfig,
   getRelatedProductsInCategory,
 } from "@/data/categoryPages";
-import { productShareMetadata } from "@/lib/seo";
+import { HOME_CARDS } from "@/data/homeCards";
+import { breadcrumbListJsonLd, productJsonLd, productShareMetadata, siteOrigin } from "@/lib/seo";
+import { categoryHubPath } from "@/lib/routes";
 
 
 /* ── Fallback product for unknown slugs ── */
@@ -20,7 +23,6 @@ const FALLBACK_PRODUCT: ProductData = {
   badges: ["CUSTOM DESIGN", "ECO-FRIENDLY"],
   deals: [],
   quantities: [
-    { qty: 50, pricePerPiece: 1.0, total: 50.0 },
     { qty: 100, pricePerPiece: 0.85, total: 85.0 },
     { qty: 500, pricePerPiece: 0.6, total: 300.0 },
   ],
@@ -32,7 +34,7 @@ const FALLBACK_PRODUCT: ProductData = {
   features: [
     { label: "Material", value: "Various options" },
     { label: "Print", value: "Full colour" },
-    { label: "Min. Order", value: "30 pieces" },
+    { label: "Min. Order", value: "100 pcs" },
     { label: "Lead Time", value: "10–18 business days" },
   ],
   details:
@@ -72,14 +74,52 @@ export default async function ProductPage({
     typeof rawFromTab === "string" ? rawFromTab : Array.isArray(rawFromTab) ? rawFromTab[0] : undefined;
   const categoryBack = getCategoryProductBackContext(slug, fromTabQuery);
 
+  const origin = siteOrigin();
+  const categorySlug = getCategorySlugForProduct(slug);
+  const categoryCard = categorySlug
+    ? HOME_CARDS.find((c) => c.category === categorySlug)
+    : undefined;
+  const productUrl = `${origin}/products/${encodeURIComponent(slug)}`;
+  const breadcrumbItems = [
+    { name: "Home", url: `${origin}/` },
+    { name: "Catalog", url: `${origin}/catalog` },
+    ...(categorySlug && categoryCard
+      ? [{ name: categoryCard.title, url: `${origin}${categoryHubPath(categorySlug)}` }]
+      : []),
+    { name: product.title, url: productUrl },
+  ];
+
   return (
-    <ProductDetailPage
-      product={product}
-      relatedProducts={relatedProducts}
-      productFaqs={productFaqs}
-      detailBlocks={detailBlocks}
-      categoryBack={categoryBack}
-      preserveFromTabForRelated={categoryBack?.tabId}
-    />
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbListJsonLd(breadcrumbItems)),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            productJsonLd({
+              name: product.title,
+              description: product.description,
+              url: productUrl,
+              image: product.images,
+              categoryName: categoryCard?.title,
+              sku: slug,
+            }),
+          ),
+        }}
+      />
+      <ProductDetailPage
+        product={product}
+        relatedProducts={relatedProducts}
+        productFaqs={productFaqs}
+        detailBlocks={detailBlocks}
+        categoryBack={categoryBack}
+        preserveFromTabForRelated={categoryBack?.tabId}
+      />
+    </>
   );
 }

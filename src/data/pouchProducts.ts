@@ -7,6 +7,7 @@ const POUCH_IMAGES = [
 ];
 
 const POUCH_QUANTITIES: ProductData["quantities"] = [
+  { qty: 100, pricePerPiece: 0.22, total: 22.0 },
   { qty: 1000, pricePerPiece: 0.12, total: 120.0 },
   { qty: 2500, pricePerPiece: 0.09, total: 225.0 },
   { qty: 5000, pricePerPiece: 0.075, total: 375.0 },
@@ -62,7 +63,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Film", value: "PET / PE, PET / MPET / PE, kraft / PE" },
       { label: "Options", value: "Zipper, valve, tear notch" },
       { label: "Fill", value: "Powder, granule, liquid (with fitment)" },
-      { label: "Min. order", value: "1,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -78,7 +79,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Seal", value: "Three or four side seal variants" },
       { label: "Print", value: "Rotogravure / flexo by run size" },
       { label: "Use", value: "Samples, single dose, flat packs" },
-      { label: "Min. order", value: "5,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -94,7 +95,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Barrier", value: "High-barrier film for O2" },
       { label: "Cap", value: "Flip-top, tethered, CR" },
       { label: "Fill", value: "Hot and ambient fill reviewed" },
-      { label: "Min. order", value: "5,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "16–28 business days" },
     ],
     details:
@@ -110,7 +111,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Placement", value: "Front or top load paths" },
       { label: "Feel", value: "Finger pull and alignment" },
       { label: "Film", value: "Matte / gloss / kraft laminate" },
-      { label: "Min. order", value: "3,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -126,7 +127,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "HFFS", value: "Compatible with horizontal lines" },
       { label: "Print", value: "Front / back register" },
       { label: "Variants", value: "Hang hole, tear notch" },
-      { label: "Min. order", value: "5,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -142,7 +143,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Look", value: "Crisp edges" },
       { label: "Print", value: "360° art possible" },
       { label: "Use", value: "Flat retail, bundles" },
-      { label: "Min. order", value: "5,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -158,7 +159,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Stand", value: "Optional stand-up with bottom gusset" },
       { label: "Film", value: "Structured laminates" },
       { label: "Print", value: "Panel breaks for gusset art" },
-      { label: "Min. order", value: "3,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -174,7 +175,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Speed", value: "VFFS friendly" },
       { label: "Print", value: "Repeat patterns" },
       { label: "Use", value: "Snacks, confectionery, samples" },
-      { label: "Min. order", value: "10,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -190,7 +191,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Seal", value: "Hermetic seal strength" },
       { label: "Open", value: "Tear notch, laser score" },
       { label: "Fill", value: "Liquid, gel, powder" },
-      { label: "Min. order", value: "10,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -205,8 +206,8 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Tooling", value: "Steel rule die for outline" },
       { label: "Window", value: "Clear PET or matte window" },
       { label: "Retail", value: "Hang holes, shaped headers" },
-      { label: "MOQ", value: "Higher than standard — break-even" },
-      { label: "Min. order", value: "5,000 pieces" },
+      { label: "MOQ", value: "100 pcs" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "16–28 business days" },
     ],
     details:
@@ -224,7 +225,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Barrier", value: "Moisture-tuned for formulas" },
       { label: "Fill", value: "Cream, gel, wipe" },
       { label: "Retail", value: "Hang hole options" },
-      { label: "Min. order", value: "3,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -240,7 +241,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Formats", value: "Flat, stand-up, sachet" },
       { label: "Refill", value: "Spout and pour paths" },
       { label: "Print", value: "Ingredient storytelling" },
-      { label: "Min. order", value: "3,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -256,7 +257,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Texture", value: "Soft-touch laminate" },
       { label: "Travel", value: "TSA-friendly sizes optional" },
       { label: "Print", value: "Shade and campaign art" },
-      { label: "Min. order", value: "3,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -272,7 +273,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Spout", value: "Pour and reclose" },
       { label: "Barrier", value: "Surfactant compatibility" },
       { label: "Retail", value: "Hang or stand-up" },
-      { label: "Min. order", value: "5,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–24 business days" },
     ],
     details:
@@ -288,7 +289,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Print", value: "Trial and legal copy" },
       { label: "Speed", value: "Expedited lanes available" },
       { label: "Formats", value: "Sachet, flat, mini stand-up" },
-      { label: "Min. order", value: "5,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -304,7 +305,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Seal", value: "Leak test protocols" },
       { label: "Zip", value: "Travel reclose" },
       { label: "Retail", value: "Hang and clip strips" },
-      { label: "Min. order", value: "3,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -320,7 +321,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Spout", value: "Pour and reclose" },
       { label: "Handle", value: "Optional die-cut handle" },
       { label: "Story", value: "Plastic reduction messaging" },
-      { label: "Min. order", value: "5,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–24 business days" },
     ],
     details:
@@ -336,7 +337,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Stiffness", value: "Film structure for face" },
       { label: "Print", value: "High-impact rotogravure" },
       { label: "Variants", value: "Multipack" },
-      { label: "Min. order", value: "5,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -352,7 +353,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Formats", value: "Stand-up, shaped, window" },
       { label: "Seasonal", value: "Short-run lanes" },
       { label: "Pairing", value: "Outer cartons optional" },
-      { label: "Min. order", value: "3,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -367,8 +368,8 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Speed", value: "Expedited production" },
       { label: "Print", value: "Bold spot colour" },
       { label: "Formats", value: "Flat, pillow, sachet" },
-      { label: "MOQ", value: "Flexible tiers" },
-      { label: "Min. order", value: "5,000 pieces" },
+      { label: "MOQ", value: "100 pcs" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "10–18 business days" },
     ],
     details:
@@ -386,7 +387,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Colour", value: "Pantone + CMYK" },
       { label: "Proofing", value: "Press proofs available" },
       { label: "Coverage", value: "Full bleed" },
-      { label: "Min. order", value: "5,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -402,7 +403,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Feel", value: "Velvety surface" },
       { label: "Retail", value: "Reduced shelf glare" },
       { label: "Print", value: "Pairs with spot gloss" },
-      { label: "Min. order", value: "3,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -418,7 +419,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Colour", value: "Maximum chroma" },
       { label: "Retail", value: "Eye-catching on shelf" },
       { label: "Pairing", value: "Spot matte for contrast" },
-      { label: "Min. order", value: "3,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -434,7 +435,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Barrier", value: "High O2 / moisture" },
       { label: "Look", value: "Metallic fields" },
       { label: "Print", value: "Overprint for colour" },
-      { label: "Min. order", value: "3,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -450,7 +451,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Story", value: "Natural, artisanal" },
       { label: "Print", value: "Flexo 1–3 colour or litho label" },
       { label: "Barrier", value: "Dry goods typical" },
-      { label: "Min. order", value: "3,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -466,7 +467,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Window", value: "Full face or window patch" },
       { label: "Print", value: "Registered to product" },
       { label: "Barrier", value: "Tuned to fill" },
-      { label: "Min. order", value: "3,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:
@@ -482,7 +483,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Ink", value: "Low-VOC inks" },
       { label: "Claims", value: "Store-drop and regional guidance" },
       { label: "Design", value: "Right-size to reduce waste" },
-      { label: "Min. order", value: "5,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–24 business days" },
     ],
     details:
@@ -498,7 +499,7 @@ const POUCH_SPECS: PouchSpec[] = [
       { label: "Formats", value: "Stand-up, flat bottom, gusset" },
       { label: "Test", value: "Seal after repeat open" },
       { label: "Print", value: "Full surface branding" },
-      { label: "Min. order", value: "3,000 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "12–22 business days" },
     ],
     details:

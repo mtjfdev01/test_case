@@ -26,19 +26,24 @@ function buildCategoryHeroImages(
     result.push({ src, alt, priority });
   };
 
+  const categoryLabel = card.heroTitle || card.title;
+
   slides.forEach((slide, idx) => {
     const src =
       slide.productImage ||
       (bannerImages.length > 0 ? bannerImages[idx % bannerImages.length] : undefined) ||
       card.image;
-    push(src, slide.title || card.heroTitle || card.title, idx === 0);
+    const alt =
+      slide.description?.replace(/\s+/g, " ").trim().slice(0, 120) ||
+      `${slide.title || categoryLabel} — custom packaging example`;
+    push(src, alt, idx === 0);
   });
 
   bannerImages.forEach((src, idx) => {
-    push(src, `${card.heroTitle || card.title} ${idx + 1}`);
+    push(src, `${categoryLabel} product photo ${idx + 1} — custom packaging sample`);
   });
 
-  push(card.image, card.heroTitle || card.title, result.length === 0);
+  push(card.image, `${categoryLabel} — custom packaging hero image`, result.length === 0);
 
   return result;
 }

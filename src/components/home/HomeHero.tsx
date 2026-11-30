@@ -42,12 +42,14 @@ function SlideCopy({
   slide,
   compact = false,
   onImage = false,
+  as,
 }: {
   slide: HeroSlide;
   compact?: boolean;
   onImage?: boolean;
+  as?: "h1" | "p";
 }) {
-  const Heading = slide.headingTag;
+  const Heading = as ?? slide.headingTag;
   const light = onImage;
 
   return (
@@ -58,18 +60,16 @@ function SlideCopy({
     >
       <p
         className={`flex items-center justify-start font-semibold uppercase tracking-[0.2em] ${
-          light ? "!text-[#8a6a2e]" : "!text-[#c5a059]"
-        } ${compact ? "gap-2.5 text-[13px] max-[360px]:text-[12px]" : "gap-3.5 text-[11px] xl:text-xs"}`}
+          compact ? "gap-2.5 text-[13px] max-[360px]:text-[12px]" : "gap-3.5 text-[11px] xl:text-xs"
+        }`}
       >
         <span
-          className={`shrink-0 rounded-full bg-gradient-to-r from-[#c5a059] to-[#ead9b8]/80 ${
+          className={`hero-text-flash-accent shrink-0 rounded-full ${
             compact ? "h-[2px] w-8" : "h-[2px] w-10"
           }`}
           aria-hidden
         />
-        <span className={`min-w-0 leading-none ${light ? "!text-[#8a6a2e]" : "!text-[#c5a059]"}`}>
-          {slide.eyebrow}
-        </span>
+        <span className="hero-text-flash min-w-0 leading-none">{slide.eyebrow}</span>
       </p>
 
       <Heading
@@ -90,7 +90,7 @@ function SlideCopy({
       </Heading>
 
       <span
-        className={`block bg-gradient-to-r from-[#c5a059] via-[#c5a059]/55 to-transparent ${
+        className={`hero-text-flash-accent block to-transparent ${
           compact ? "mt-3.5 h-px w-14" : "mt-5 h-px w-[4.5rem]"
         }`}
         aria-hidden
@@ -119,7 +119,7 @@ function SlideCopy({
       >
         <Link
           href={slide.primary.href}
-          className={`inline-flex items-center whitespace-nowrap rounded-full font-semibold shadow-[0_10px_28px_rgba(0,0,0,0.18)] transition-all active:scale-[0.98] ${
+          className={`inline-flex items-center whitespace-nowrap rounded-full border border-[#1dd1a1] font-semibold shadow-[0_10px_28px_rgba(0,0,0,0.18)] transition-all active:scale-[0.98] ${
             light
               ? "!bg-[#132f2b] !text-white hover:!bg-[#0f241f]"
               : "!bg-white !text-[#132f2b] hover:!bg-[#f7f3ea]"
@@ -142,10 +142,10 @@ function SlideCopy({
         </Link>
         <Link
           href={slide.secondary.href}
-          className={`inline-flex items-center whitespace-nowrap rounded-full border font-semibold transition-all active:scale-[0.98] ${
+          className={`inline-flex items-center whitespace-nowrap rounded-full border border-[#1dd1a1] font-semibold transition-all active:scale-[0.98] ${
             light
-              ? "border-[#132f2b]/35 !bg-white/75 !text-[#132f2b] backdrop-blur-sm hover:border-[#132f2b] hover:!bg-white"
-              : "border-[#c5a059]/75 bg-[#c5a059]/10 !text-white hover:border-[#c5a059] hover:bg-[#c5a059]/20"
+              ? "!bg-white/75 !text-[#132f2b] backdrop-blur-sm hover:!bg-white"
+              : "bg-[#1dd1a1]/10 !text-white hover:bg-[#1dd1a1]/20"
           } ${
             compact
               ? "px-5 py-3.5 text-[15px] max-[360px]:px-4 max-[360px]:text-[14px]"
@@ -187,7 +187,7 @@ export default function HomeHero({ onReady }: HomeHeroProps) {
         />
         <div className="pointer-events-none absolute inset-x-0 top-0 z-10 px-5 pt-7 sm:px-7 sm:pt-9">
           <div className="pointer-events-auto">
-            <SlideCopy slide={HERO_SLIDE} compact onImage />
+            <SlideCopy slide={HERO_SLIDE} compact onImage as="p" />
           </div>
         </div>
       </div>
@@ -195,7 +195,7 @@ export default function HomeHero({ onReady }: HomeHeroProps) {
       {/* Desktop: separate text + image panels */}
       <div className="relative mx-auto hidden max-w-[1400px] lg:grid lg:h-[min(72vh,640px)] lg:min-h-[560px] lg:grid-cols-[minmax(0,36%)_minmax(0,64%)] lg:items-stretch lg:gap-3">
         <div className="relative z-20 flex h-full flex-col justify-center overflow-hidden rounded-[2rem] bg-[var(--dark-primary-green)] px-9 py-12 text-white shadow-[0_18px_50px_rgba(19,47,43,0.14)] xl:px-12">
-          <SlideCopy slide={HERO_SLIDE} />
+          <SlideCopy slide={HERO_SLIDE} as="h1" />
         </div>
         <div className="relative h-full min-h-0 overflow-hidden rounded-[2rem] bg-[#f4f1ec] shadow-[0_18px_50px_rgba(19,47,43,0.10)]">
           <Image

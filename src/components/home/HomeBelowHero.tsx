@@ -4,7 +4,7 @@ import { useState } from "react";
 // import CategoryFocusCarousel from "@/components/home/CategoryFocusCarousel";
 import HowItWorks from "@/components/home/HowItWorks";
 import NewHowItWorks from "@/components/home/NewHowItWorks";
-import TestimonialsSection from "@/components/home/TestimonialsSection";
+// import TestimonialsSection from "@/components/home/TestimonialsSection";
 import HomeFaqs from "@/components/home/HomeFaqs";
 import Footer from "@/components/home/Footer";
 import AllProductsRowCarousel from "@/components/home/AllProductsRowCarousel";
@@ -70,7 +70,8 @@ export default function HomeBelowHero({
         <HowItWorks />
       </div>
       <PackagingInfoTabs className="mb-12 mt-12 md:mt-20" />
-      <TestimonialsSection />
+      {/* Hidden: unverifiable testimonial / performance claims (SEO audit) */}
+      {/* <TestimonialsSection /> */}
       <HomeFaqs />
       <Footer />
     </>

@@ -7,7 +7,6 @@ const RIGID_IMAGES = [
 ];
 
 const RIGID_QUANTITIES: ProductData["quantities"] = [
-  { qty: 50, pricePerPiece: 3.5, total: 175.0 },
   { qty: 100, pricePerPiece: 2.9, total: 290.0 },
   { qty: 250, pricePerPiece: 2.4, total: 600.0 },
   { qty: 500, pricePerPiece: 1.95, total: 975.0 },
@@ -61,7 +60,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Magnets", value: "Concealed neodymium — custom placement" },
       { label: "Print", value: "Full CMYK + spot / white" },
       { label: "Finish", value: "Soft-touch, matte, gloss, or foil lamination" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–22 business days" },
     ],
     details:
@@ -77,7 +76,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Pull", value: "Ribbon, thumb notch, or metal pull tab" },
       { label: "Print", value: "Exterior / interior full colour" },
       { label: "Fit", value: "Tuned slide resistance & stop" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–22 business days" },
     ],
     details:
@@ -93,7 +92,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Depth", value: "Telescope or flush lip profiles" },
       { label: "Print", value: "Wrap + edge-to-edge art options" },
       { label: "Stacking", value: "Optional nesting for fulfilment" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–22 business days" },
     ],
     details:
@@ -109,7 +108,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Reveal", value: "Configurable step height & contrast wrap" },
       { label: "Print", value: "Interior contrast panels optional" },
       { label: "Inserts", value: "Foam / paper / molded fit" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "16–24 business days" },
     ],
     details:
@@ -125,7 +124,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Panels", value: "Optional fold-out flaps or sleeves" },
       { label: "Print", value: "Continuous art across spine optional" },
       { label: "Closure", value: "Magnet, elastic, or ribbon tie" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "16–24 business days" },
     ],
     details:
@@ -141,7 +140,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Hinge", value: "Tape-reinforced or cloth hinge options" },
       { label: "Closure", value: "Magnet, hook & loop, or tuck" },
       { label: "Print", value: "Inside-out print available" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–22 business days" },
     ],
     details:
@@ -157,7 +156,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Assembly", value: "Fast pack — lid seats by alignment pins" },
       { label: "Print", value: "Full wrap, spot UV, or foil" },
       { label: "Depth", value: "Tuned for insert + product stack" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–22 business days" },
     ],
     details:
@@ -173,7 +172,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Freight", value: "Ships knocked-down; assembles in seconds" },
       { label: "Print", value: "Pre-wrapped panels before folding" },
       { label: "Strength", value: "Corner keys specified to your weight class" },
-      { label: "Min. order", value: "100 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "18–26 business days" },
     ],
     details:
@@ -189,7 +188,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Anchor", value: "Reinforced anchor points — no tear-out" },
       { label: "Structure", value: "Pairs with lift-off, drawer, or hinged bases" },
       { label: "Print", value: "Foil-stamped ribbon tags optional" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–22 business days" },
     ],
     details:
@@ -205,7 +204,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Campaigns", value: "Interchangeable sleeve artwork" },
       { label: "Tray", value: "Window cutouts or blind cover" },
       { label: "Print", value: "High-coverage sleeve + tray contrast" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–22 business days" },
     ],
     details:
@@ -223,7 +222,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Insert", value: "Foam, satin wrap, or vacuum form" },
       { label: "Finish", value: "Soft-touch, metallic wrap, foil logo" },
       { label: "Compliance", value: "Weight-tested for glass bottle classes" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–22 business days" },
     ],
     details:
@@ -239,7 +238,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Insert", value: "Paper, EVA, or molded pulp options" },
       { label: "Print", value: "Interior ingredient storytelling panels" },
       { label: "Finish", value: "Moisture-tolerant lamination where needed" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–22 business days" },
     ],
     details:
@@ -255,7 +254,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Reveal", value: "Window, ribbon, or staged lift layers" },
       { label: "Print", value: "Seasonal sleeves or permanent branding" },
       { label: "Retail", value: "Hang-tab or stackable base options" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "16–24 business days" },
     ],
     details:
@@ -271,7 +270,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Mirror", value: "Optional mirror well & protective film" },
       { label: "Refill", value: "Magnetic pans or modular wells" },
       { label: "Print", value: "Shade names & finish callouts" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "16–24 business days" },
     ],
     details:
@@ -287,7 +286,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Fit", value: "Ring, pendant, bracelet, or earring maps" },
       { label: "Finish", value: "Jewellery-safe adhesives & wraps" },
       { label: "Display", value: "Convertible lid props optional" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–22 business days" },
     ],
     details:
@@ -303,7 +302,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Protection", value: "Shock pads and corner buffers" },
       { label: "Scent", value: "Optional interior varnish for fragrance oils" },
       { label: "Print", value: "Burn instruction panels" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–22 business days" },
     ],
     details:
@@ -319,7 +318,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Interior", value: "Ribbon ties or paper bands optional" },
       { label: "Print", value: "Large-format fashion imagery" },
       { label: "Retail", value: "Stackable bases for shelf" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–22 business days" },
     ],
     details:
@@ -335,7 +334,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Layout", value: "Device, cable, and doc wells" },
       { label: "Print", value: "Spec callouts & regulatory zones" },
       { label: "Protection", value: "Drop scenarios reviewed with weight class" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "16–24 business days" },
     ],
     details:
@@ -351,7 +350,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Space", value: "Minis, full size, and note wells" },
       { label: "Print", value: "Hashtag & CTA panels optional" },
       { label: "Durability", value: "Hinge cycle suited to media handling" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "16–24 business days" },
     ],
     details:
@@ -367,7 +366,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Carry", value: "Ribbon, rope, or integrated handle" },
       { label: "Layout", value: "Mixed heights & partition maps" },
       { label: "Print", value: "Seasonal or permanent brand systems" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "18–26 business days" },
     ],
     details:
@@ -385,7 +384,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Routing", value: "CAD-driven cavities & finger lifts" },
       { label: "Finish", value: "Flocked or bare foam surfaces" },
       { label: "Pairing", value: "Any rigid shell — magnetic, lift-off, drawer" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "16–24 business days" },
     ],
     details:
@@ -401,7 +400,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Colour", value: "Brand-matched fabric swatches" },
       { label: "Fit", value: "Die-cut wells for trays and singles" },
       { label: "Shell", value: "Pairs with shoulder, lift-off, or book styles" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "16–24 business days" },
     ],
     details:
@@ -417,7 +416,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Layout", value: "Configurable cell counts" },
       { label: "Print", value: "Printed partition faces optional" },
       { label: "Scale", value: "From duo sets to large assortments" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–22 business days" },
     ],
     details:
@@ -433,7 +432,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Coverage", value: "Exterior, interior, or both" },
       { label: "Proofing", value: "Contract proofs & drawdowns" },
       { label: "Colour", value: "Pantone + CMYK governance" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "14–22 business days" },
     ],
     details:
@@ -449,7 +448,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Register", value: "Fine type & logo targeting" },
       { label: "Pairing", value: "Works with soft-touch or gloss laminate" },
       { label: "Art", value: "Vector foil masks supplied or built by studio" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "16–24 business days" },
     ],
     details:
@@ -465,7 +464,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Effects", value: "Blind, registered, or combo foil + emboss" },
       { label: "Substrate", value: "Tuned for paper wrap thickness" },
       { label: "Art", value: "Minimum line weights reviewed pre-tool" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "18–26 business days" },
     ],
     details:
@@ -481,7 +480,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Wrap", value: "Corner tension & grain direction controlled" },
       { label: "Print", value: "Conservative ink coverage where needed" },
       { label: "Pairing", value: "Foil or deboss on texture" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "16–24 business days" },
     ],
     details:
@@ -497,7 +496,7 @@ const RIGID_SPECS: RigidSpec[] = [
       { label: "Laminate", value: "PP-free or low-plastic options where feasible" },
       { label: "Ink", value: "Vegetable / low-VOC programs" },
       { label: "Disclosure", value: "Recycle messaging panels optional" },
-      { label: "Min. order", value: "50 pieces" },
+      { label: "Min. order", value: "100 pcs" },
       { label: "Lead time", value: "16–24 business days" },
     ],
     details:

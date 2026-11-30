@@ -26,19 +26,19 @@ type CategoryDisplayConfig = {
 };
 
 const ICON_BY_SLUG: Record<string, CategoryLayoutIcon> = {
-  rigid_boxes: "rigid",
-  corrugated_boxes: "corrugated",
-  custom_pouches: "pouch",
-  carry_bags: "bag",
-  kraft_boxes: "kraft",
-  labels_and_tags: "label",
-  art_card_boxes: "artcard",
+  "rigid-boxes": "rigid",
+  "corrugated-boxes": "corrugated",
+  "custom-pouches": "pouch",
+  "carry-bags": "bag",
+  "kraft-boxes": "kraft",
+  "labels-and-tags": "label",
+  "art-card-boxes": "artcard",
   "christmas-packaging": "christmas",
 };
 
 /** Edit copy and slider image paths here. */
 const DISPLAY: Record<string, CategoryDisplayConfig> = {
-  rigid_boxes: {
+  "rigid-boxes": {
     description: "Custom rigid boxes for luxury products, magnetic closures, and premium gift packaging.",
     images: [
       "/assets/images/categories/categories_layout/rigid_box/rigid_cat_main (1).png",
@@ -47,7 +47,7 @@ const DISPLAY: Record<string, CategoryDisplayConfig> = {
       "/assets/images/categories/categories_layout/rigid_box/rigid_cat_main (4).png",
     ],
   },
-  corrugated_boxes: {
+  "corrugated-boxes": {
     description: "Custom corrugated boxes for shipping, mailers, and durable branded cartons.",
     images: [
       "/assets/images/categories/categories_layout/corrugrated/corrugrated (1).png",
@@ -56,14 +56,14 @@ const DISPLAY: Record<string, CategoryDisplayConfig> = {
       "/assets/images/categories/categories_layout/corrugrated/corrugrated (4).png",
     ],
   },
-  custom_pouches: {
+  "custom-pouches": {
     description: "Custom pouches with stand-up, zipper, and printed flexible packaging options.",
     images: [
       "/assets/images/categories/categories_layout/pouches/elegant_pouch_packaging_arrangement.png",
       "/assets/images/categories/categories_layout/pouches/elegant_pouch_packaging_arrangement (2).png",
     ],
   },
-  carry_bags: {
+  "carry-bags": {
     description: "Custom paper shopping bags, kraft carry bags, and luxury retail bags with branded handles.",
     images: [
       "/assets/images/categories/categories_layout/shopping_bags/shopping_bags (1).png",
@@ -71,14 +71,14 @@ const DISPLAY: Record<string, CategoryDisplayConfig> = {
       "/assets/images/categories/categories_layout/shopping_bags/shopping_bags (3).png",
     ],
   },
-  kraft_boxes: {
+  "kraft-boxes": {
     description: "Custom kraft boxes with natural texture and eco-friendly print for sustainable brands.",
     images: [
       "/assets/images/categories/categories_layout/kraft_paper/kraft_paper (1).png",
       "/assets/images/categories/categories_layout/kraft_paper/kraft_paper (2).png",
     ],
   },
-  labels_and_tags: {
+  "labels-and-tags": {
     description: "Custom hang tags, product labels, and seals that keep brand identity consistent.",
     images: [
       "/assets/images/categories/categories_layout/Labels & Stickers/label_stickers (1).webp",
@@ -86,7 +86,7 @@ const DISPLAY: Record<string, CategoryDisplayConfig> = {
       "/assets/images/categories/categories_layout/Labels & Stickers/label_stickers (3).webp",
     ],
   },
-  art_card_boxes: {
+  "art-card-boxes": {
     description: "Custom folding cartons on art card board with vibrant print, coated stocks, and retail-ready finishing.",
     images: [
       "/assets/images/categories/categories_layout/art_card/art_card (1).webp",
@@ -108,13 +108,13 @@ const DISPLAY: Record<string, CategoryDisplayConfig> = {
 
 const CATEGORY_ORDER = [
   "christmas-packaging",
-  "art_card_boxes",
-  "corrugated_boxes",
-  "custom_pouches",
-  "carry_bags",
-  "kraft_boxes",
-  "labels_and_tags",
-  "rigid_boxes",
+  "art-card-boxes",
+  "corrugated-boxes",
+  "custom-pouches",
+  "carry-bags",
+  "kraft-boxes",
+  "labels-and-tags",
+  "rigid-boxes",
 ] as const;
 
 function homeCardForSlug(slug: string) {

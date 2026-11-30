@@ -17,7 +17,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about",
     "/catalog",
     "/quote",
-    "/thank-you",
     "/audit",
     "/support",
     "/sale",

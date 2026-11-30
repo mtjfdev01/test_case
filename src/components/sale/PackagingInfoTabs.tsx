@@ -79,14 +79,14 @@ function MediaSlideLightbox({
             // eslint-disable-next-line @next/next/no-img-element
             <img
               src={item.src}
-              alt={item.label}
+              alt={`${item.label} packaging material sample`}
               className="max-h-full max-w-full object-contain"
               decoding="async"
             />
           ) : (
             <Image
               src={item.src}
-              alt={item.label}
+              alt={`${item.label} packaging material sample`}
               fill
               unoptimized
               className="object-contain"
@@ -123,11 +123,11 @@ function buildMediaSlides(
       >
         <Image
           src={item.src}
-          alt=""
+          alt={`${item.label} packaging material sample`}
           fill
           className={objectFit === "contain" ? "object-contain p-3" : "object-cover"}
-          sizes="(max-width: 640px) 264px, 280px"
-          quality={90}
+          sizes="(max-width: 640px) 132px, 140px"
+          quality={75}
         />
       </button>
       {showLabel && (

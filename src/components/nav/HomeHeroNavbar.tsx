@@ -211,7 +211,7 @@ export default function HomeHeroNavbar({ variant = "overlay" }: HomeHeroNavbarPr
                         >
                           <Image
                             src={activeMega.megaMenuImage}
-                            alt=""
+                            alt={activeMega.title || "Packaging category"}
                             fill
                             className="object-cover"
                             sizes="220px"
@@ -251,7 +251,7 @@ export default function HomeHeroNavbar({ variant = "overlay" }: HomeHeroNavbarPr
               <span className="absolute left-0 right-0 top-1/2 z-[1] h-[96px] w-full -translate-y-1/2 overflow-hidden border-0 ring-0 outline-none sm:h-[112px] md:h-[132px]">
                 <Image
                   src="/assets/images/logos/logo.png"
-                  alt=""
+                  alt="Brandsface logo"
                   fill
                   className="border-0 object-contain object-center p-1 outline-none ring-0"
                   sizes="(max-width: 640px) 152px, (max-width: 768px) 180px, 205px"

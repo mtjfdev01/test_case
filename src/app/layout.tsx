@@ -32,11 +32,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteOrigin()),
   title: {
-    default: "Custom Printed Boxes & Packaging for U.S. Brands | BrandsFace",
+    default: "Custom Printed Boxes & Packaging for US Brands | Brandsface",
     template: "%s",
   },
   description:
-    "Get custom printed boxes and packaging for your U.S. business. Explore folding cartons, rigid gift boxes, corrugated mailers, and pouches. Request a quote.",
+    "Get custom printed boxes and packaging for your US business. Explore folding cartons, rigid boxes, corrugated boxes, kraft boxes, carry bags, and pouches.",
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: '48x48' },

@@ -67,7 +67,6 @@ export default function CategoryGridCard({ item }: Props) {
               </svg>
             </span>
           </span>
-          <span className="sr-only">View More...</span>
         </div>
       </Link>
     </article>

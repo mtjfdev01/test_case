@@ -177,12 +177,12 @@ function LinkedInIcon({ className }: { className?: string }) {
 const SOCIAL: { label: string; href: string; icon: ComponentType<{ className?: string }> }[] = [
   {
     label: "Instagram",
-    href: "https://www.instagram.com/brands.face?igsh=OWRuZnpxdmt0YmJn",
+    href: "https://www.instagram.com/brands.face",
     icon: InstagramIcon,
   },
   {
     label: "TikTok",
-    href: "https://www.tiktok.com/@Brandsface?_r=1&_t=ZS-94Z4BX3eAku",
+    href: "https://www.tiktok.com/@Brandsface",
     icon: TikTokIcon,
   },
   {
